@@ -11,7 +11,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 
 load_dotenv()
-
+#Openwhether API Key add yours to get the Data
 OPENWEATHER_API_KEY = os.getenv("OPENWEATHER_API_KEY", "")
 
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"

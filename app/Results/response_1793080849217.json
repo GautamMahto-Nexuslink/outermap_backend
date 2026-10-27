@@ -1,0 +1,93 @@
+{
+  "location_name": "Itasca State Park",
+  "latitude": 47.197192229282486,
+  "longitude": -95.1655853455409,
+  "is_indoors": false,
+  "hours": [],
+  "contact_number": null,
+  "email": null,
+  "details": null,
+  "amenities": [
+    "Parking"
+  ],
+  "safety_alerts": [
+    {
+      "type": "Snow",
+      "message": "Current conditions: Snow. Exercise caution.",
+      "severity": "high"
+    }
+  ],
+  "images": [],
+  "trails": [
+    {
+      "name": "Aiton Heights Trail",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Trail details not available.",
+      "images": [],
+      "safety_alerts": [
+        {
+          "type": "Snow",
+          "message": "Current conditions: Snow. Exercise caution.",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "Bohall Wilderness Trail",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Surface: Ground.",
+      "images": [],
+      "safety_alerts": [
+        {
+          "type": "Snow",
+          "message": "Current conditions: Snow. Exercise caution.",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "Brower Trail",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Trail details not available.",
+      "images": [],
+      "safety_alerts": [
+        {
+          "type": "Snow",
+          "message": "Current conditions: Snow. Exercise caution.",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "Deer Park Trail",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Trail details not available.",
+      "images": [],
+      "safety_alerts": [
+        {
+          "type": "Snow",
+          "message": "Current conditions: Snow. Exercise caution.",
+          "severity": "high"
+        }
+      ]
+    },
+    {
+      "name": "Eagle Scout Trail",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Surface: Ground.",
+      "images": [],
+      "safety_alerts": [
+        {
+          "type": "Snow",
+          "message": "Current conditions: Snow. Exercise caution.",
+          "severity": "high"
+        }
+      ]
+    }
+  ]
+}

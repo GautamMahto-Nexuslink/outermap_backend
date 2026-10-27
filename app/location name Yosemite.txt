@@ -1,0 +1,57 @@
+{
+  "location_name": "Yosemite Valley",
+  "latitude": 37.7456,
+  "longitude": -119.5936,
+  "is_indoors": false,
+  "hours": [],
+  "contact_number": null,
+  "email": null,
+  "details": "Yosemite Valley is a glacial valley in Yosemite National Park in the western Sierra Nevada mountains of Central California, United States. The valley is about 7.5 mi (12.1 km) long and 3,000 to 3,500 ft deep, surrounded by high granite summits such as Half Dome and El Capitan, and densely forested with pines. The valley is drained by the Merced River, and a multitude of streams and waterfalls flow into it, including Tenaya, Illilouette, Yosemite and Bridalveil Creeks. Yosemite Falls is the highe",
+  "amenities": [
+    "Restaurant",
+    "Picnic Area",
+    "Viewpoint",
+    "Drinking Water",
+    "Restrooms",
+    "Info / Visitor Center",
+    "Telephone"
+  ],
+  "safety_alerts": [],
+  "images": [
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Half_Dome_with_Eastern_Yosemite_Valley.jpg/1280px-Half_Dome_with_Eastern_Yosemite_Valley.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg/1280px-Panoramic_Overview_from_Glacier_Point_over_Yosemite_Valley_2013_Alternative.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg/1280px-Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Valley_View_Yosemite_August_2013_002.jpg/1280px-Valley_View_Yosemite_August_2013_002.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Yosemite_meadows_2004-09-04.jpg/1280px-Yosemite_meadows_2004-09-04.jpg"
+  ],
+  "trails": [
+    {
+      "name": "Mirror Lake Loop",
+      "status": "Open",
+      "activity": "Hiking",
+      "description": "Yosemite Valley is a glacial valley in Yosemite National Park in the western Sierra Nevada mountains of Central California, United States. The valley is about 7.5 mi (12.1 km) long and 3,000 to 3,500 ft deep, surrounded by high granite summits such as Half Dome and El Capitan, and densely forested with pines. The valley is drained by the Merced River, and a multitude of streams and waterfalls flow into it, including Tenaya, Illilouette, Yosemite and Bridalveil Creeks. Yosemite Falls is the highe",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Yosemite_national_park_mirror_lake_2010u.JPG/1280px-Yosemite_national_park_mirror_lake_2010u.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Yosemite_National_Park_%28CA%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2022_--_2815.jpg/1280px-Yosemite_National_Park_%28CA%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2022_--_2815.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Yosemite_National_Park_%28CA%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2022_--_2823.jpg/1280px-Yosemite_National_Park_%28CA%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2022_--_2823.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Yosemite_National_Park_%28California%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2012_--_4685.jpg/1280px-Yosemite_National_Park_%28California%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2012_--_4685.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Yosemite_National_Park_%28California%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2012_--_4687.jpg/1280px-Yosemite_National_Park_%28California%2C_USA%29%2C_Yosemite_Valley%2C_Mirror_Lake_--_2012_--_4687.jpg"
+      ],
+      "safety_alerts": []
+    },
+    {
+      "name": "Valley Floor Trail",
+      "status": "Open – Verify Current Conditions",
+      "activity": "Hiking",
+      "description": "Yosemite Valley is a glacial valley in Yosemite National Park in the western Sierra Nevada mountains of Central California, United States. The valley is about 7.5 mi (12.1 km) long and 3,000 to 3,500 ft deep, surrounded by high granite summits such as Half Dome and El Capitan, and densely forested with pines. The valley is drained by the Merced River, and a multitude of streams and waterfalls flow into it, including Tenaya, Illilouette, Yosemite and Bridalveil Creeks. Yosemite Falls is the highe",
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg/1280px-Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Foggy_Yosemite_Valley_Floor_%28Unsplash%29.jpg/1280px-Foggy_Yosemite_Valley_Floor_%28Unsplash%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Valley_Floor_Yosemite.JPG/1280px-Valley_Floor_Yosemite.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Yosemite_Valley_Floor_Tour_01.jpg/1280px-Yosemite_Valley_Floor_Tour_01.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Yosemite_Valley_Floor_Tour_03.jpg/1280px-Yosemite_Valley_Floor_Tour_03.jpg"
+      ],
+      "safety_alerts": []
+    }
+  ]
+}

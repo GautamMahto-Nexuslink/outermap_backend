@@ -1,0 +1,20 @@
+{
+  "location_name": "Itasca State Park",
+  "latitude": 47.197192229282486,
+  "longitude": -95.1655853455409,
+  "is_indoors": false,
+  "trails": [
+    { "name": "Aiton Heights Trail" },
+    { "name": "Bohall Wilderness Trail" },
+    { "name": "Brower Trail" },
+    { "name": "Deer Park Trail" },
+    { "name": "Eagle Scout Trail" }
+  ]
+}
+
+
+
+
+
+
+

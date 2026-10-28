@@ -15,7 +15,8 @@ tabs, filled with data pulled live from free/public APIs:
   hours, contact info, amenities, trail geometry and tags (surface,
   difficulty, access restrictions)
 - **Open-Meteo Elevation** — elevation gain along each trail's geometry
-- **Wikimedia Commons** — photos of the location and of each trail
+- **Bing image search** — photos of the location and of each trail
+  (scraped results page, no key), with **Wikimedia Commons** as fallback
 - **Wikipedia** — overview text for the park (and for well-known trails)
 - **OpenWeatherMap** — current conditions + forecast → weather warnings/tips
 
@@ -75,8 +76,9 @@ admin to review in the UI, not something to publish automatically.
 - `_fetch_weather` — One Call 3.0 (current + 8-day daily + official alerts),
   falling back to free 2.5 `weather` + `forecast`, normalised to
   `{current, days, alerts}`
-- `_fetch_commons_images` — quoted-phrase text search for the location name,
-  geosearch as fallback
+- `_fetch_map_images` — Bing search for the location name (result must
+  mention it); else `_fetch_commons_images` (quoted-phrase text search,
+  geosearch as fallback)
 - `_wiki_nearby_titles` — Wikipedia geosearch (10 km). Reused for the park
   overview, trail overviews and the City / Region fallback.
 
@@ -94,12 +96,13 @@ instead of failing the request.
      pieces; else (coordinates only) the footpath nearest the point within
      60 m, extended by `_follow_path` until a fork.
   3. In parallel: `_fetch_elevations` (≤100 points resampled along the
-     geometry), `_fetch_trail_image_titles`, and a Wikipedia summary if a
+     geometry), `_fetch_trail_images` (Bing URLs whose page mentions the
+     trail; else Commons titles from `_fetch_trail_image_titles`), and a Wikipedia summary if a
      nearby article title matches the trail name.
 
 ### Phase 3 — one batched Commons call
-All trail image titles are deduped and resolved in one
-`_resolve_commons_urls_mapped` call.
+Commons fallback titles (trails Bing found nothing for) are deduped and
+resolved in one `_resolve_commons_urls_mapped` call.
 
 ### Assembly (pure CPU)
 - Map: hours → `_summarise_hours`; season → `_seasonal_closure`; status,

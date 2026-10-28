@@ -1,6 +1,8 @@
 import os
 import asyncio
 import calendar
+import html
+import json
 import math
 import re
 import time
@@ -27,6 +29,7 @@ OVERPASS_URLS = [
 OSM_API = "https://api.openstreetmap.org/api/0.6"
 NOMINATIM_URL = "https://nominatim.openstreetmap.org"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+BING_IMAGES = "https://www.bing.com/images/async"
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKI_SUMMARY = "https://{lang}.wikipedia.org/api/rest_v1/page/summary"
 ELEVATION_API = "https://api.open-meteo.com/v1/elevation"
@@ -121,6 +124,10 @@ _HEADERS = {"User-Agent": os.getenv(
     "HTTP_USER_AGENT",
     "MapTrailsAPI/3.0 (https://github.com/GautamMahto-Nexuslink/outermap_backend)",
 )}
+# Bing serves its image results only to browser-like clients.
+_BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+}
 # Parks whose bounding box is at most this many square degrees are downloaded
 # in one OSM API call (~1–4 MB, 2–4 s) instead of querying Overpass, which is
 # often congested; trails inside the park then reuse that download.
@@ -130,6 +137,8 @@ _OSM_API_MAX_AREA = 0.03
 # gate both so per-trail fan-out doesn't trigger 429s.
 _OVERPASS_SLOTS = asyncio.Semaphore(2)
 _COMMONS_SLOTS = asyncio.Semaphore(4)
+# Bing image search is scraped, not a keyed API; keep its fan-out modest.
+_WEB_IMAGE_SLOTS = asyncio.Semaphore(4)
 _NOMINATIM_LOCK = asyncio.Lock()
 _nominatim_last_call = [0.0]
 
@@ -1268,6 +1277,123 @@ async def _fetch_trail_image_titles(
     return []
 
 
+# ── Bing images ───────────────────────────────────────────────────────────────
+
+# Each result's metadata (`m`) is followed in the same tag by its link, which
+# carries the full image's height and width.
+_BING_RESULT = re.compile(r'\bm="([^"]+)"[^>]*?exph=(\d+)&amp;expw=(\d+)')
+# Map renders hide "map" inside longer words: static-map, trailstaticmap, sitemap.
+_MAP_IN_URL = re.compile(r"map(?!le)")
+# Words too common in park names to tie a photo to one park.
+_GENERIC_PLACE_WORDS = {
+    "state", "national", "provincial", "regional", "county", "city", "park", "parks",
+    "forest", "recreation", "area", "reserve", "preserve", "wilderness", "lake", "river",
+    "the", "of", "and",
+}
+
+
+def _web_image_keep(result: dict, must_mention: Optional[str], place: Optional[str]) -> bool:
+    url = result.get("image") or ""
+    width, height = result.get("width") or 0, result.get("height") or 0
+    # Whole-URL words, so map renders like ".../static-map/..." and ".../maps/123/share_image" are caught.
+    url_words = {w.rstrip("s") for w in re.findall(r"[a-z]+", url.lower())}
+    if not url.startswith("https://") or url_words & _SKIP_IMAGE_WORDS or _MAP_IN_URL.search(url.lower()):
+        return False
+    # Thumbnails and page banners make poor gallery photos.
+    if width < 400 or height < 250 or width > 3 * height:
+        return False
+    words = _tokens(f"{result.get('title', '')} {result.get('page', '')}")
+    # Results for one trail otherwise fill up with park-wide photos.
+    if must_mention and not _tokens(must_mention) <= words:
+        return False
+    # …and with same-named trails in other parks.
+    if place and (distinctive := _tokens(place) - _GENERIC_PLACE_WORDS) and not distinctive & words:
+        return False
+    return True
+
+
+async def _web_image_results(client: httpx.AsyncClient, query: str) -> list[dict]:
+    """Bing image search results as {image, page, title, width, height}.
+
+    Uses the HTML fragment Bing's own image grid loads; it needs no API key.
+    """
+    async with _WEB_IMAGE_SLOTS:
+        for attempt in range(2):
+            try:
+                if attempt:
+                    await asyncio.sleep(1.5)
+                resp = await client.get(BING_IMAGES, params={
+                    "q": query, "first": 0, "count": 35, "mmasync": 1,
+                }, headers=_BROWSER_HEADERS)
+                if resp.status_code != 200:
+                    continue
+                results = []
+                for meta, height, width in _BING_RESULT.findall(resp.text):
+                    try:
+                        d = json.loads(html.unescape(meta))
+                    except ValueError:
+                        continue
+                    if d.get("murl"):
+                        results.append({
+                            "image": d["murl"], "page": d.get("purl", ""), "title": d.get("t", ""),
+                            "width": int(width), "height": int(height),
+                        })
+                return results
+            except Exception:
+                continue
+    return []
+
+
+async def _fetch_web_images(
+    client: httpx.AsyncClient,
+    query: str,
+    max_count: int = 5,
+    must_mention: Optional[str] = None,
+    place: Optional[str] = None,
+) -> list[str]:
+    """Direct image URLs from Bing image search.
+
+    must_mention → keep only results whose page title or URL contains every word of it.
+    place        → …and at least one distinctive word of this park name.
+    """
+    results = await _web_image_results(client, query)
+    return list(dict.fromkeys(
+        r["image"] for r in results if _web_image_keep(r, must_mention, place)))[:max_count]
+
+
+async def _fetch_map_images(
+    client: httpx.AsyncClient, location_name: str, lat: float, lng: float, max_count: int = 8
+) -> list[str]:
+    """Location photos: Bing image search first, Wikimedia Commons as fallback."""
+    return (
+        await _fetch_web_images(client, location_name, max_count, must_mention=location_name)
+        or await _fetch_commons_images(client, location_name, max_count, lat=lat, lng=lng, text_first=True)
+    )
+
+
+async def _fetch_trail_images(
+    client: httpx.AsyncClient,
+    trail_names: list[str],
+    location_name: str,
+    max_count: int = 5,
+    lat: Optional[float] = None,
+    lng: Optional[float] = None,
+) -> tuple[list[str], list[str]]:
+    """Trail photos as (urls, commons_titles).
+
+    Bing is searched for each name (input name, then the matched OSM name)
+    and must mention the trail. Only when it finds nothing are Commons titles
+    returned, to be resolved in the batched Phase 3 call.
+    """
+    for trail_name in trail_names:
+        stripped = _TRAIL_SUFFIXES.sub("", trail_name).strip() or trail_name
+        urls = await _fetch_web_images(
+            client, f"{trail_name} {location_name}", max_count, must_mention=stripped, place=location_name)
+        if urls:
+            return urls, []
+    return [], await _fetch_trail_image_titles(client, trail_names, location_name, max_count, lat, lng)
+
+
 # ── Wikipedia descriptions ────────────────────────────────────────────────────
 
 def _tokens(text: str) -> set[str]:
@@ -1685,9 +1811,9 @@ async def _fetch_trail_data(
         names.append(osm_name)
     wiki_title = next((t for n in names if (t := _best_title(n, nearby_wiki_titles, 0.9))), None)
 
-    elevations, image_titles, wiki = await asyncio.gather(
+    elevations, images, wiki = await asyncio.gather(
         _fetch_elevations(client, lines),
-        _fetch_trail_image_titles(
+        _fetch_trail_images(
             client, names, location_name, max_count=5,
             lat=lat if has_coords else None, lng=lng if has_coords else None,
         ),
@@ -1700,7 +1826,8 @@ async def _fetch_trail_data(
         "tags": tags,
         "lines": lines,
         "elevations": elevations if isinstance(elevations, list) else [],
-        "image_titles": image_titles if isinstance(image_titles, list) else [],
+        "image_urls": images[0] if isinstance(images, tuple) else [],
+        "image_titles": images[1] if isinstance(images, tuple) else [],
         "wiki": wiki if isinstance(wiki, str) else None,
     }
 
@@ -1734,7 +1861,8 @@ def _assemble_trail(
         or data.get("wiki")
         or _trail_overview(trail.name, location_name, activity, distance, unit, gain, difficulty, tags)
     )
-    images = [url for t in data.get("image_titles", []) if (url := title_url_map.get(t))][:5]
+    images = data.get("image_urls") or [
+        url for t in data.get("image_titles", []) if (url := title_url_map.get(t))][:5]
 
     return TrailDetails(
         latitude=data.get("lat"),
@@ -1782,8 +1910,7 @@ async def get_map_info(request: MapRequest) -> MapResponse:
         place_res, weather_res, images_res, wiki_titles_res = await asyncio.gather(
             _fetch_place_bundle(client, request.location_name, lat, lng),
             _fetch_weather(client, lat, lng),
-            _fetch_commons_images(client, request.location_name, max_count=8,
-                                  lat=lat, lng=lng, text_first=True),
+            _fetch_map_images(client, request.location_name, lat, lng, max_count=8),
             _wiki_nearby_titles(client, lat, lng),
             return_exceptions=True,
         )
@@ -1810,7 +1937,8 @@ async def get_map_info(request: MapRequest) -> MapResponse:
         )
         trail_data: list[dict] = [r if isinstance(r, dict) else {} for r in trail_results]
 
-        # Phase 3 — resolve all trail image titles in one batched Commons call.
+        # Phase 3 — resolve the Commons fallback titles of trails Bing
+        # found nothing for in one batched call.
         unique_titles = list(dict.fromkeys(t for d in trail_data for t in d.get("image_titles", [])))
         title_url_map: dict[str, str] = {}
         if unique_titles:

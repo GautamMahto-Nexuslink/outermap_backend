@@ -1,0 +1,289 @@
+{
+    "location_name": "Lake Bronson State Park",
+    "latitude": 48.7259,
+    "longitude": -96.5994,
+    "is_indoors": false,
+    "map_details": {
+        "basic_info": {
+            "map_name": "Lake Bronson State Park",
+            "current_map_status": "Open",
+            "open_time": null,
+            "close_time": null,
+            "select_days": "All Days",
+            "city_region": "Lake Bronson",
+            "state_province": "Minnesota",
+            "country": "United States",
+            "contact_mobile": null,
+            "contact_email": null,
+            "website": "https://www.dnr.state.mn.us/state_parks/park.html?id=spk00208#homepage",
+            "metric_distance": "Miles",
+            "detailed_overview": "Lake Bronson State Park is a state park off of Kittson County Highway 28 East near Lake Bronson in the northwestern corner of Minnesota.",
+            "hours": []
+        },
+        "map_amenities": [
+            "Boat Launch",
+            "Restrooms",
+            "Showers",
+            "RV Campground",
+            "Parking",
+            "Campsite",
+            "Playground"
+        ],
+        "permits": [
+            {
+                "name": "Camping Reservation",
+                "description": "Reservations are recommended for campsites.",
+                "required": false,
+                "source": "OpenStreetMap"
+            }
+        ],
+        "safety_and_alerts": {
+            "seasonal_closures": {
+                "start_date": null,
+                "end_date": null,
+                "published": false
+            },
+            "weather_warnings": [
+                {
+                    "date": "2026-10-27T00:00",
+                    "alert_types": [
+                        "Snow"
+                    ],
+                    "message": "Forecast: High 6\u00b0C / low -1\u00b0C, wind up to 4 m/s.",
+                    "severity": "medium",
+                    "published": false
+                }
+            ],
+            "safety_tips": {
+                "text": "It is currently -1\u00b0C \u2014 dress in layers and watch for ice on trails, bridges and boardwalks.\nNo drinking water is mapped here \u2014 bring enough water with you.\nWear a life jacket on the water.\nUse fires only in designated fire rings and fully extinguish them.\nStay on marked trails, carry a map and tell someone your plans; mobile coverage may be limited.",
+                "published": false
+            },
+            "advisory_tips": {
+                "text": "Check https://www.dnr.state.mn.us/state_parks/park.html?id=spk00208#homepage for current conditions and closures before visiting.",
+                "published": false
+            }
+        },
+        "media": {
+            "images": [
+                "https://upload.wikimedia.org/wikipedia/commons/2/21/LadyslipperLBSP.jpg",
+                "https://upload.wikimedia.org/wikipedia/commons/1/1d/LakeBronsonStateParkTower.jpg",
+                "https://upload.wikimedia.org/wikipedia/commons/8/87/Lake_Bronson_Dam.JPG",
+                "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lake_Bronson_Dam_-_Lake_Bronson_State_Park%2C_Minnesota_%2825069411948%29.jpg/1280px-Lake_Bronson_Dam_-_Lake_Bronson_State_Park%2C_Minnesota_%2825069411948%29.jpg",
+                "https://upload.wikimedia.org/wikipedia/commons/7/78/Lake_Bronson_SP_observation_tower.JPG",
+                "https://upload.wikimedia.org/wikipedia/commons/c/c6/MushroomLBSP.jpg"
+            ]
+        }
+    },
+    "trails": [
+        {
+            "latitude": 48.725989,
+            "longitude": -96.618533,
+            "osm_match": "Hiking Club Trail",
+            "basic_info": {
+                "trail_name": "Hiking Club Trail",
+                "trail_status": "Open",
+                "associated_map": "Lake Bronson State Park",
+                "activity_type": "Hiking",
+                "detailed_overview": "Hiking Club Trail is a 3.56-mile easy hiking trail in Lake Bronson State Park. The surface is mostly unpaved. It has about 54 m of elevation gain.",
+                "synonyms": [
+                    "Hiking Club"
+                ],
+                "trail_visibility": true
+            },
+            "metrics": {
+                "distance": 3.56,
+                "unit": "miles",
+                "estimated_duration_min": 91,
+                "elevation_gain_m": 54,
+                "difficulty_level": "Easy"
+            },
+            "safety_and_alerts": {
+                "seasonal_closures": {
+                    "start_date": null,
+                    "end_date": null,
+                    "published": false
+                },
+                "weather_warnings": [
+                    {
+                        "date": "2026-10-27T00:00",
+                        "alert_types": [
+                            "Snow"
+                        ],
+                        "message": "Forecast: High 6\u00b0C / low -1\u00b0C, wind up to 4 m/s.",
+                        "severity": "medium",
+                        "published": false
+                    }
+                ],
+                "trail_alerts": [
+                    {
+                        "alert_type": "Use Restriction",
+                        "note": "No bicycles, horses allowed.",
+                        "published": false
+                    }
+                ],
+                "safety_tips": {
+                    "text": "Allow about 1 h 31 min and carry at least 1 L of water per person.\nThe surface is unpaved \u2014 use suitable footwear.\nIt is currently -1\u00b0C \u2014 dress in layers and watch for ice on trails, bridges and boardwalks.",
+                    "published": false
+                }
+            },
+            "media": {
+                "images": []
+            }
+        },
+        {
+            "latitude": null,
+            "longitude": null,
+            "osm_match": "Meander Trail",
+            "basic_info": {
+                "trail_name": "Meander Trail",
+                "trail_status": "Open",
+                "associated_map": "Lake Bronson State Park",
+                "activity_type": "Horseback Riding",
+                "detailed_overview": "Meander Trail is a 1.99-mile easy horseback riding trail in Lake Bronson State Park. It has about 20 m of elevation gain.",
+                "synonyms": [
+                    "Meander"
+                ],
+                "trail_visibility": true
+            },
+            "metrics": {
+                "distance": 1.99,
+                "unit": "miles",
+                "estimated_duration_min": 33,
+                "elevation_gain_m": 20,
+                "difficulty_level": "Easy"
+            },
+            "safety_and_alerts": {
+                "seasonal_closures": {
+                    "start_date": null,
+                    "end_date": null,
+                    "published": false
+                },
+                "weather_warnings": [
+                    {
+                        "date": "2026-10-27T00:00",
+                        "alert_types": [
+                            "Snow"
+                        ],
+                        "message": "Forecast: High 6\u00b0C / low -1\u00b0C, wind up to 4 m/s.",
+                        "severity": "medium",
+                        "published": false
+                    }
+                ],
+                "trail_alerts": [
+                    {
+                        "alert_type": "Use Restriction",
+                        "note": "No bicycles allowed.",
+                        "published": false
+                    }
+                ],
+                "safety_tips": {
+                    "text": "Allow about 33 min and carry at least 0.5 L of water per person.\nHorses may use this trail \u2014 yield to riders.\nIt is currently -1\u00b0C \u2014 dress in layers and watch for ice on trails, bridges and boardwalks.",
+                    "published": false
+                }
+            },
+            "media": {
+                "images": []
+            }
+        },
+        {
+            "latitude": 48.730505,
+            "longitude": -96.619579,
+            "osm_match": "unnamed path",
+            "basic_info": {
+                "trail_name": "Trail 14",
+                "trail_status": "Open",
+                "associated_map": "Lake Bronson State Park",
+                "activity_type": "Hiking",
+                "detailed_overview": "Trail 14 is a 0.09-mile easy hiking trail in Lake Bronson State Park. It is mostly flat.",
+                "synonyms": [],
+                "trail_visibility": true
+            },
+            "metrics": {
+                "distance": 0.09,
+                "unit": "miles",
+                "estimated_duration_min": 2,
+                "elevation_gain_m": 0,
+                "difficulty_level": "Easy"
+            },
+            "safety_and_alerts": {
+                "seasonal_closures": {
+                    "start_date": null,
+                    "end_date": null,
+                    "published": false
+                },
+                "weather_warnings": [
+                    {
+                        "date": "2026-10-27T00:00",
+                        "alert_types": [
+                            "Snow"
+                        ],
+                        "message": "Forecast: High 6\u00b0C / low -1\u00b0C, wind up to 4 m/s.",
+                        "severity": "medium",
+                        "published": false
+                    }
+                ],
+                "trail_alerts": [],
+                "safety_tips": {
+                    "text": "Allow about 2 min and carry at least 0.5 L of water per person.\nIt is currently -1\u00b0C \u2014 dress in layers and watch for ice on trails, bridges and boardwalks.",
+                    "published": false
+                }
+            },
+            "media": {
+                "images": []
+            }
+        },
+        {
+            "latitude": 48.727741,
+            "longitude": -96.592683,
+            "osm_match": "unnamed path",
+            "basic_info": {
+                "trail_name": "Trail 22",
+                "trail_status": "Open",
+                "associated_map": "Lake Bronson State Park",
+                "activity_type": "Horseback Riding",
+                "detailed_overview": "Trail 22 is a 1.62-mile easy horseback riding trail in Lake Bronson State Park. It has about 53 m of elevation gain.",
+                "synonyms": [],
+                "trail_visibility": true
+            },
+            "metrics": {
+                "distance": 1.62,
+                "unit": "miles",
+                "estimated_duration_min": 29,
+                "elevation_gain_m": 53,
+                "difficulty_level": "Easy"
+            },
+            "safety_and_alerts": {
+                "seasonal_closures": {
+                    "start_date": null,
+                    "end_date": null,
+                    "published": false
+                },
+                "weather_warnings": [
+                    {
+                        "date": "2026-10-27T00:00",
+                        "alert_types": [
+                            "Snow"
+                        ],
+                        "message": "Forecast: High 6\u00b0C / low -1\u00b0C, wind up to 4 m/s.",
+                        "severity": "medium",
+                        "published": false
+                    }
+                ],
+                "trail_alerts": [
+                    {
+                        "alert_type": "Use Restriction",
+                        "note": "No bicycles allowed.",
+                        "published": false
+                    }
+                ],
+                "safety_tips": {
+                    "text": "Allow about 29 min and carry at least 0.5 L of water per person.\nHorses may use this trail \u2014 yield to riders.\nIt is currently -1\u00b0C \u2014 dress in layers and watch for ice on trails, bridges and boardwalks.",
+                    "published": false
+                }
+            },
+            "media": {
+                "images": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+OpenStreetMap supplies most of the content: hours, contact details, amenities, permits, trail shapes and tags.
+Nominatim finds the park and its address.
+Wikipedia supplies the overviews.
+Wikimedia Commons supplies the photos.
+Open-Meteo supplies elevation.
+OpenWeatherMap supplies weather. It's the only source that needs an API key; without it, the weather sections are empty.
+
+

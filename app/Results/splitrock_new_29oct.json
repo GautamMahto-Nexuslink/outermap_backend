@@ -1,0 +1,505 @@
+{
+  "location_name": "Split Rock Lighthouse State Park",
+  "latitude": 47.1929391,
+  "longitude": -91.4059445,
+  "is_indoors": false,
+  "map_details": {
+    "basic_info": {
+      "map_name": "Split Rock Lighthouse State Park",
+      "current_map_status": "Open",
+      "open_time": "08:00",
+      "close_time": "22:00",
+      "select_days": "All Days",
+      "city_region": "Beaver Bay Township",
+      "state_province": "Minnesota",
+      "country": "United States",
+      "contact_mobile": null,
+      "contact_email": null,
+      "website": "https://www.dnr.state.mn.us/state_parks/park.html?id=spk00266",
+      "metric_distance": "Miles",
+      "detailed_overview": "Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is best known for the picturesque Split Rock Lighthouse, one of the most photographed lighthouses in the United States. Built by the United States Lighthouse Service in 1910, the lighthouse and some adjacent buildings have been restored and the Minnesota Historical Society operates them as a museum. The park is 2,200-acre (890 ha).",
+      "hours": [
+        {
+          "day": "Monday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Tuesday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Wednesday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Thursday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Friday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Saturday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        },
+        {
+          "day": "Sunday",
+          "open": "08:00",
+          "close": "22:00",
+          "is_closed": false
+        }
+      ]
+    },
+    "map_amenities": [
+      "Shelter",
+      "Parking",
+      "Showers",
+      "Restrooms",
+      "Viewpoint",
+      "Picnic Area",
+      "Campsite",
+      "Info / Visitor Center",
+      "Drinking Water",
+      "Ranger Station"
+    ],
+    "permits": [
+      {
+        "name": "Camping Reservation",
+        "description": "Campsites require a reservation.",
+        "required": true,
+        "source": "OpenStreetMap"
+      }
+    ],
+    "safety_and_alerts": {
+      "seasonal_closures": {
+        "start_date": null,
+        "end_date": null,
+        "published": false
+      },
+      "weather_warnings": [
+        {
+          "date": "2026-11-02T00:00",
+          "alert_types": [
+            "Heavy Rain"
+          ],
+          "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+          "severity": "medium",
+          "published": false
+        }
+      ],
+      "safety_tips": {
+        "text": "Use fires only in designated fire rings and fully extinguish them.\nStay on marked trails, carry a map and tell someone your plans; mobile coverage may be limited.",
+        "published": false
+      },
+      "advisory_tips": {
+        "text": "Posted opening hours: 08:00-22:00.\nCheck https://www.dnr.state.mn.us/state_parks/park.html?id=spk00266 for current conditions and closures before visiting.",
+        "published": false
+      }
+    },
+    "media": {
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Split_Rock_Light_Station.jpg/1280px-Split_Rock_Light_Station.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c1/SplitRockLighthouse_AerialView.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/7/7e/Splitrock_Wharf.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/West_Split_Rock_River.jpg/1280px-West_Split_Rock_River.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/9/92/Split_RockMN_arf2.JPG",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Splitrock_lighthouse.jpg/1280px-Splitrock_lighthouse.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gitchi_Gami_State_Trail_at_Split_Rock_River.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/a/a4/Split_RockMN_arf5.JPG",
+        "https://lakesuperiorcircletour.info/wp-content/uploads/2021/04/Split-Rock-Lighthouse-MN-2-Laurie-Jacobson-scaled.jpg",
+        "https://www.cascadevacationrentals.com/wp-content/uploads/2020/01/SplitRockStateParkandLighthouse-86-scaled.jpg",
+        "https://lakesuperiorcircletour.info/wp-content/uploads/2023/12/Split-Rock-Lighthouse-MN-Daniel-Murphy.jpg",
+        "https://lakesuperiorcircletour.info/wp-content/uploads/2021/04/Split-Rock-Lighthouse-Patricia-Grindley.jpg",
+        "https://www.touristsecrets.com/wp-content/uploads/2024/10/breathtaking-vistas-at-split-rock-lighthouse-state-park-1728703355.jpg",
+        "https://www.viaggi-usa.it/wp-content/uploads/2023/05/split-rock-lighthouse-state-park.webp",
+        "https://daytripper28.com/wp-content/uploads/2022/01/Split-Rock-LIghthouse-SP-Lighthouse-Vert-scaled.jpg",
+        "https://lakecounty-chamber.com/wp-content/uploads/2020/03/GettyImages-657640340-scaled.jpg"
+      ]
+    }
+  },
+  "trails": [
+    {
+      "latitude": 47.200907,
+      "longitude": -91.367727,
+      "osm_match": "Little Two Harbors Trail",
+      "basic_info": {
+        "trail_name": "Little Two Harbors Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Little Two Harbors Trail is a 1.58-mile moderate hiking trail in Split Rock Lighthouse State Park. The surface is mostly ground. It has about 114 m of elevation gain.",
+        "synonyms": [
+          "Little Two Harbors"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 1.58,
+        "unit": "miles",
+        "estimated_duration_min": 50,
+        "elevation_gain_m": 114,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 50 min and carry at least 0.5 L of water per person.\nThe surface is ground — use suitable footwear.\nShared with cyclists — keep right and listen for bikes.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://northshorevisitor.com/wp-content/uploads/2022/04/picnictable-splitrockstatepark.jpg"
+        ]
+      }
+    },
+    {
+      "latitude": 47.192481,
+      "longitude": -91.388429,
+      "osm_match": "Gitchi-Gami State Trail",
+      "basic_info": {
+        "trail_name": "Gitchi-Gami State Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Cycling",
+        "detailed_overview": "The Gitchi-Gami State Trail is a multi-use recreational trail in development along the North Shore of Lake Superior in Minnesota, USA. Planned to extend 88 miles (142 km) from Two Harbors to Grand Marais, the trail currently comprises five unconnected segments. The route will be situated primarily along state-owned right-of-way for Minnesota State Highway 61, with deviations for greater scenic diversity. \"Gitchi-Gami\" is an anglicization of the name for Lake Superior in the Ojibwe language.",
+        "synonyms": [
+          "GGST",
+          "Gitchi-Gami State"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 7.09,
+        "unit": "miles",
+        "estimated_duration_min": 58,
+        "elevation_gain_m": 180,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 58 min and carry at least 0.5 L of water per person.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gitchi_Gami_State_Trail_at_Split_Rock_River.jpg",
+          "https://i.ytimg.com/vi/9wx9j2a1tdc/maxresdefault.jpg",
+          "https://d2exd72xrrp1s7.cloudfront.net/www/000/1k6/vr/vr3dqvr0enb3159j23b3uorzz44g0rp5v-uhi48244255/0?width=768&height=576&crop=true"
+        ]
+      }
+    },
+    {
+      "latitude": 47.195748,
+      "longitude": -91.412888,
+      "osm_match": "Superior Hiking Trail",
+      "basic_info": {
+        "trail_name": "Superior Hiking Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Superior Hiking Trail is a 13.15-mile hard hiking trail in Split Rock Lighthouse State Park. It has about 525 m of elevation gain.",
+        "synonyms": [
+          "SHT",
+          "Superior Hiking"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 13.15,
+        "unit": "miles",
+        "estimated_duration_min": 370,
+        "elevation_gain_m": 525,
+        "difficulty_level": "Hard"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 6 h 10 min and carry at least 3.5 L of water per person.\nThis is a demanding trail — make sure your fitness and gear match the route.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/West_Split_Rock_River.jpg/1280px-West_Split_Rock_River.jpg",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNjQwNjU0NTUvYmQ3MjVkZTBhZGE0MWE4MmIyZWMzMDNkN2ExYmIzMDMuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoiMzUyMCIsImhlaWdodCI6IjE2MDAiLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGwsImpwZWciOnsidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5naW5nIjp0cnVlLCJvcHRpbWlzZVNjYW5zIjp0cnVlLCJxdWFudGlzYXRpb25UYWJsZSI6M319fQ%3D%3D&w=3840&q=75",
+          "https://www.alltrails.com/_next/image?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNzgwNTA5NTAvOTU5NDViMTliNzgwZDA1MjY5ODY1ODgyYWVjNTE1MzEuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjozNTIwLCJoZWlnaHQiOjE2MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19&w=3840&q=90",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNjQ4NjIxMjMvNzBiOTg1Mjg4Y2U3YzZmZjYyMTRmOTRlYjlmMGNkYTYuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoiMzUyMCIsImhlaWdodCI6IjE2MDAiLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGwsImpwZWciOnsidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5naW5nIjp0cnVlLCJvcHRpbWlzZVNjYW5zIjp0cnVlLCJxdWFudGlzYXRpb25UYWJsZSI6M319fQ%3D%3D&w=3840&q=75",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTEyMDI0NjI0LzkzYjg1MjRhM2NiNGFmNmFjNGMzOGU0ZWIyN2NiN2E4LmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjM1MjAiLCJoZWlnaHQiOiIxNjAwIiwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsLCJqcGVnIjp7InRyZWxsaXNRdWFudGlzYXRpb24iOnRydWUsIm92ZXJzaG9vdERlcmluZ2luZyI6dHJ1ZSwib3B0aW1pc2VTY2FucyI6dHJ1ZSwicXVhbnRpc2F0aW9uVGFibGUiOjN9fX0%3D&w=3840&q=75",
+          "https://www.perfectduluthday.com/wp-content/uploads/2016/12/110924-split-rock-lighthouse.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/4/49/West_Split_Rock_River_waterfall.JPG"
+        ]
+      }
+    },
+    {
+      "latitude": 47.19492,
+      "longitude": -91.383208,
+      "osm_match": "Day Hill Trail",
+      "basic_info": {
+        "trail_name": "Day Hill Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Day Hill Trail is a 0.32-mile hard hiking trail in Split Rock Lighthouse State Park. The surface is mostly ground. It has about 38 m of elevation gain.",
+        "synonyms": [
+          "Day Hill"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 0.32,
+        "unit": "miles",
+        "estimated_duration_min": 11,
+        "elevation_gain_m": 38,
+        "difficulty_level": "Hard"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 11 min and carry at least 0.5 L of water per person.\nThe surface is ground — use suitable footwear.\nThis is a demanding trail — make sure your fitness and gear match the route.\nShared with cyclists — keep right and listen for bikes.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 47.186154,
+      "longitude": -91.397512,
+      "osm_match": "Corundum Mine Site",
+      "basic_info": {
+        "trail_name": "Corundum Mine Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Trail Running",
+        "detailed_overview": "Corundum Mine Trail is a 0.18-mile hard trail running trail in Split Rock Lighthouse State Park. The surface is mostly ground. It has about 23 m of elevation gain.",
+        "synonyms": [
+          "Corundum Mine Site",
+          "Corundum Mine"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 0.18,
+        "unit": "miles",
+        "estimated_duration_min": 3,
+        "elevation_gain_m": 23,
+        "difficulty_level": "Hard"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 3 min and carry at least 0.5 L of water per person.\nThe surface is ground — use suitable footwear.\nThis is a demanding trail — make sure your fitness and gear match the route.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 47.189537,
+      "longitude": -91.401307,
+      "osm_match": "Merrill Logging Trail",
+      "basic_info": {
+        "trail_name": "Merrill Logging Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Merrill Logging Trail is a 0.82-mile moderate hiking trail in Split Rock Lighthouse State Park. The surface is mostly ground. It has about 38 m of elevation gain.",
+        "synonyms": [
+          "Merrill Logging"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 0.82,
+        "unit": "miles",
+        "estimated_duration_min": 24,
+        "elevation_gain_m": 38,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 24 min and carry at least 0.5 L of water per person.\nThe surface is ground — use suitable footwear.\nShared with cyclists — keep right and listen for bikes.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 47.184729,
+      "longitude": -91.412688,
+      "osm_match": "Superior Hiking Trail",
+      "basic_info": {
+        "trail_name": "Superior Hiking Spur Trail",
+        "trail_status": "Open",
+        "associated_map": "Split Rock Lighthouse State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Superior Hiking Spur Trail is a 13.15-mile hard hiking trail in Split Rock Lighthouse State Park. It has about 525 m of elevation gain.",
+        "synonyms": [
+          "Superior Hiking Trail",
+          "SHT",
+          "Superior Hiking Spur"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 13.15,
+        "unit": "miles",
+        "estimated_duration_min": 370,
+        "elevation_gain_m": 525,
+        "difficulty_level": "Hard"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 11°C / low 9°C, wind up to 3 m/s, 17.2 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "Allow about 6 h 10 min and carry at least 3.5 L of water per person.\nThis is a demanding trail — make sure your fitness and gear match the route.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/West_Split_Rock_River.jpg/1280px-West_Split_Rock_River.jpg",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNjQwNjU0NTUvYmQ3MjVkZTBhZGE0MWE4MmIyZWMzMDNkN2ExYmIzMDMuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoiMzUyMCIsImhlaWdodCI6IjE2MDAiLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGwsImpwZWciOnsidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5naW5nIjp0cnVlLCJvcHRpbWlzZVNjYW5zIjp0cnVlLCJxdWFudGlzYXRpb25UYWJsZSI6M319fQ%3D%3D&w=3840&q=75",
+          "https://www.alltrails.com/_next/image?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNzgwNTA5NTAvOTU5NDViMTliNzgwZDA1MjY5ODY1ODgyYWVjNTE1MzEuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjozNTIwLCJoZWlnaHQiOjE2MDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbCwianBlZyI6eyJ0cmVsbGlzUXVhbnRpc2F0aW9uIjp0cnVlLCJvdmVyc2hvb3REZXJpbmdpbmciOnRydWUsIm9wdGltaXNlU2NhbnMiOnRydWUsInF1YW50aXNhdGlvblRhYmxlIjozfX19&w=3840&q=90",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvNjQ4NjIxMjMvNzBiOTg1Mjg4Y2U3YzZmZjYyMTRmOTRlYjlmMGNkYTYuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJ3ZWJwIiwicmVzaXplIjp7IndpZHRoIjoiMzUyMCIsImhlaWdodCI6IjE2MDAiLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGwsImpwZWciOnsidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5naW5nIjp0cnVlLCJvcHRpbWlzZVNjYW5zIjp0cnVlLCJxdWFudGlzYXRpb25UYWJsZSI6M319fQ%3D%3D&w=3840&q=75",
+          "https://www.alltrails.com/mugen/image/trail-app-router?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMTEyMDI0NjI0LzkzYjg1MjRhM2NiNGFmNmFjNGMzOGU0ZWIyN2NiN2E4LmpwZyIsImVkaXRzIjp7InRvRm9ybWF0Ijoid2VicCIsInJlc2l6ZSI6eyJ3aWR0aCI6IjM1MjAiLCJoZWlnaHQiOiIxNjAwIiwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsLCJqcGVnIjp7InRyZWxsaXNRdWFudGlzYXRpb24iOnRydWUsIm92ZXJzaG9vdERlcmluZ2luZyI6dHJ1ZSwib3B0aW1pc2VTY2FucyI6dHJ1ZSwicXVhbnRpc2F0aW9uVGFibGUiOjN9fX0%3D&w=3840&q=75",
+          "https://www.perfectduluthday.com/wp-content/uploads/2016/12/110924-split-rock-lighthouse.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/4/49/West_Split_Rock_River_waterfall.JPG"
+        ]
+      }
+    }
+  ]
+}

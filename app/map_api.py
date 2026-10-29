@@ -10,6 +10,7 @@ import urllib.parse
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from difflib import SequenceMatcher
+from pathlib import Path
 from typing import Optional
 
 import httpx
@@ -139,6 +140,20 @@ _OVERPASS_SLOTS = asyncio.Semaphore(2)
 _COMMONS_SLOTS = asyncio.Semaphore(4)
 # Bing image search is scraped, not a keyed API; keep its fan-out modest.
 _WEB_IMAGE_SLOTS = asyncio.Semaphore(4)
+# Bing's own cached copy (~474 px wide, on bing.net) of each result image,
+# by original URL; saved instead when the original's site can't be reached.
+_BING_CACHED_COPY: dict[str, str] = {}
+_BING_CACHED_COPY_MAX = 5000
+# Every /map call saves its images here, under their original file names, in
+# <park>/images/ and <park>/<trail>/.
+IMAGE_DOWNLOAD_DIR = Path(os.getenv("IMAGE_DOWNLOAD_DIR") or Path(__file__).parent / "Downloads")
+_IMAGE_EXTENSIONS = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif"}
+# Files with these extensions in an image folder are replaced on every call.
+_SAVED_IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
+# Commons thumbnails are named "1280px-<original name>".
+_THUMB_PREFIX = re.compile(r"^\d+px-")
+_MAX_IMAGE_BYTES = 20 * 1024 * 1024
+_DOWNLOAD_SLOTS = asyncio.Semaphore(6)
 _NOMINATIM_LOCK = asyncio.Lock()
 _nominatim_last_call = [0.0]
 
@@ -1112,31 +1127,38 @@ def _image_url(ii: dict) -> Optional[str]:
     return url.split("?utm_", 1)[0] if url else None
 
 
-async def _resolve_commons_urls(
-    client: httpx.AsyncClient, titles: list[str], max_count: int
-) -> list[str]:
-    """Batch-resolve Wikimedia Commons file titles to thumb URLs."""
-    resp = await _commons_get(client, {
-        "action": "query",
-        "titles": "|".join(titles),
-        "prop": "imageinfo",
-        "iiprop": "url",
-        "iiurlwidth": 1200,
-    })
-    resp.raise_for_status()
-    pages = resp.json().get("query", {}).get("pages", {})
-    return [
-        url
-        for page in pages.values()
-        for ii in page.get("imageinfo", [])
-        if (url := _image_url(ii))
-    ][:max_count]
+# Community ratings on Commons, best first; files in none of these are ranked
+# by whether Wikipedia articles use them, then left in search order.
+_COMMONS_RATED = {
+    "Category:Featured pictures on Wikimedia Commons": 0,
+    "Category:Quality images": 1,
+    "Category:Valued images sorted by promotion date": 1,
+}
+_COMMONS_USED_ON_WIKIPEDIA = 2
+_COMMONS_UNRATED = 3
+# "Split Rock Lighthouse State Park" → "Split Rock Lighthouse": rated photos
+# are often described by the landmark, not the park's full name.
+_PARK_SUFFIX = re.compile(
+    r"\s+(state|national|provincial|regional|county|city|municipal)?\s*"
+    r"(park|forest|recreation area|reserve|preserve|wilderness)s?$", re.IGNORECASE)
+# Search syntax for "in any rated category".
+_COMMONS_RATED_SEARCH = "incategory:" + "|".join(
+    c.removeprefix("Category:").replace(" ", "_") for c in _COMMONS_RATED)
 
 
-async def _resolve_commons_urls_mapped(
+def _commons_tier(page: dict) -> int:
+    tiers = [_COMMONS_RATED[c["title"]] for c in page.get("categories", []) if c["title"] in _COMMONS_RATED]
+    if tiers:
+        return min(tiers)
+    if any(u.get("wiki", "").endswith("wikipedia.org") for u in page.get("globalusage", [])):
+        return _COMMONS_USED_ON_WIKIPEDIA
+    return _COMMONS_UNRATED
+
+
+async def _resolve_commons_ranked(
     client: httpx.AsyncClient, titles: list[str]
-) -> dict[str, str]:
-    """Batch-resolve up to 50 Commons titles to thumb URLs, returned as {title: url}.
+) -> dict[str, tuple[str, int]]:
+    """Batch-resolve up to 50 Commons titles to {title: (thumb URL, rating tier)}.
 
     Retries up to 3 times with backoff on rate-limit or transient errors — the
     preceding per-trail search burst can temporarily exhaust the Commons rate
@@ -1145,9 +1167,13 @@ async def _resolve_commons_urls_mapped(
     params = {
         "action": "query",
         "titles": "|".join(titles[:50]),
-        "prop": "imageinfo",
+        "prop": "imageinfo|categories|globalusage",
         "iiprop": "url",
         "iiurlwidth": 1200,
+        "clcategories": "|".join(_COMMONS_RATED),
+        "cllimit": "max",
+        "gunamespace": 0,
+        "gulimit": "max",
     }
     for attempt in range(3):
         try:
@@ -1160,13 +1186,13 @@ async def _resolve_commons_urls_mapped(
             data = resp.json().get("query", {})
             norm: dict[str, str] = {n["from"]: n["to"] for n in data.get("normalized", [])}
             pages = data.get("pages", {})
-            result: dict[str, str] = {}
+            result: dict[str, tuple[str, int]] = {}
             for page in pages.values():
                 page_title = page.get("title", "")
                 for ii in page.get("imageinfo", []):
                     url = _image_url(ii)
                     if url and page_title:
-                        result[page_title] = url
+                        result[page_title] = (url, _commons_tier(page))
             for orig, canonical in norm.items():
                 if canonical in result and orig not in result:
                     result[orig] = result[canonical]
@@ -1174,6 +1200,19 @@ async def _resolve_commons_urls_mapped(
         except Exception:
             continue
     return {}
+
+
+def _rank_images(
+    web_urls: list[str], commons: list[tuple[str, int]], max_commons: int
+) -> list[str]:
+    """Rated Commons photos, then Bing, then the remaining Commons photos.
+
+    `commons` is in search order; sorting is stable, so it breaks ties.
+    """
+    commons = sorted(commons, key=lambda c: c[1])[:max_commons]
+    rated = [url for url, tier in commons if tier < _COMMONS_UNRATED]
+    unrated = [url for url, tier in commons if tier == _COMMONS_UNRATED]
+    return list(dict.fromkeys(rated + web_urls + unrated))
 
 
 async def _commons_text_titles(client: httpx.AsyncClient, query: str, limit: int) -> list[str]:
@@ -1217,15 +1256,15 @@ async def _commons_geo_titles(
         return []
 
 
-async def _fetch_commons_images(
+async def _fetch_commons_titles(
     client: httpx.AsyncClient,
     query: str,
-    max_count: int = 5,
+    limit: int,
     lat: Optional[float] = None,
     lng: Optional[float] = None,
     text_first: bool = False,
 ) -> list[str]:
-    """Fetch images from Wikimedia Commons.
+    """Commons file titles for a place, in search order.
 
     text_first=True  → topic-specific text search first, geosearch as fallback
     text_first=False → geosearch near lat/lng first, text search as fallback
@@ -1233,14 +1272,12 @@ async def _fetch_commons_images(
     async def _text_search() -> list[str]:
         # Quoted: an unquoted search matches the words anywhere and returns
         # scanned documents that merely mention the place.
-        titles = (await _commons_text_titles(client, f'"{query}" filetype:bitmap', max_count * 3))[:max_count]
-        return await _resolve_commons_urls(client, titles, max_count) if titles else []
+        return await _commons_text_titles(client, f'"{query}" filetype:bitmap', limit)
 
     async def _geo_search() -> list[str]:
         if lat is None or lng is None:
             return []
-        titles = (await _commons_geo_titles(client, lat, lng, 3000, max_count * 3))[:max_count]
-        return await _resolve_commons_urls(client, titles, max_count) if titles else []
+        return await _commons_geo_titles(client, lat, lng, 3000, limit)
 
     first, second = (_text_search, _geo_search) if text_first else (_geo_search, _text_search)
     return await first() or await second()
@@ -1284,6 +1321,16 @@ async def _fetch_trail_image_titles(
 _BING_RESULT = re.compile(r'\bm="([^"]+)"[^>]*?exph=(\d+)&amp;expw=(\d+)')
 # Map renders hide "map" inside longer words: static-map, trailstaticmap, sitemap.
 _MAP_IN_URL = re.compile(r"map(?!le)")
+# Official and trail sites, ranked above blogs: government, US state agencies
+# (dnr.state.mn.us), tourism boards (exploreminnesota.com, visitduluth.com).
+_TRUSTED_IMAGE_HOST = re.compile(
+    r"(\.gov|\.gov\.[a-z]{2}|\.state\.[a-z]{2}\.us|alltrails\.com|tripadvisor\.[a-z.]+)$"
+    r"|^(www\.)?(visit|explore)[a-z]+\.")
+# Stock sites serve watermarked previews.
+_STOCK_IMAGE_HOST = re.compile(
+    r"(^|\.)(alamy|shutterstock|istockphoto|gettyimages|dreamstime|depositphotos|123rf)\.|stock\.adobe\.com")
+# Images at least this wide are ranked above smaller ones.
+_LARGE_IMAGE_WIDTH = 1200
 # Words too common in park names to tie a photo to one park.
 _GENERIC_PLACE_WORDS = {
     "state", "national", "provincial", "regional", "county", "city", "park", "parks",
@@ -1292,12 +1339,24 @@ _GENERIC_PLACE_WORDS = {
 }
 
 
+def _host(url: str) -> str:
+    return urllib.parse.urlsplit(url).hostname or ""
+
+
+def _web_image_rank(result: dict) -> tuple[bool, bool]:
+    """Sort key: trusted sites first, then large images; Bing's order breaks ties."""
+    return (not _TRUSTED_IMAGE_HOST.search(_host(result.get("page", ""))),
+            (result.get("width") or 0) < _LARGE_IMAGE_WIDTH)
+
+
 def _web_image_keep(result: dict, must_mention: Optional[str], place: Optional[str]) -> bool:
     url = result.get("image") or ""
     width, height = result.get("width") or 0, result.get("height") or 0
     # Whole-URL words, so map renders like ".../static-map/..." and ".../maps/123/share_image" are caught.
     url_words = {w.rstrip("s") for w in re.findall(r"[a-z]+", url.lower())}
     if not url.startswith("https://") or url_words & _SKIP_IMAGE_WORDS or _MAP_IN_URL.search(url.lower()):
+        return False
+    if any(_STOCK_IMAGE_HOST.search(_host(u)) for u in (url, result.get("page", ""))):
         return False
     # Thumbnails and page banners make poor gallery photos.
     if width < 400 or height < 250 or width > 3 * height:
@@ -1338,6 +1397,11 @@ async def _web_image_results(client: httpx.AsyncClient, query: str) -> list[dict
                             "image": d["murl"], "page": d.get("purl", ""), "title": d.get("t", ""),
                             "width": int(width), "height": int(height),
                         })
+                        if d.get("turl"):
+                            _BING_CACHED_COPY[d["murl"]] = d["turl"]
+                # Oldest entries first: dicts keep insertion order.
+                for stale in list(_BING_CACHED_COPY)[:max(0, len(_BING_CACHED_COPY) - _BING_CACHED_COPY_MAX)]:
+                    del _BING_CACHED_COPY[stale]
                 return results
             except Exception:
                 continue
@@ -1351,24 +1415,45 @@ async def _fetch_web_images(
     must_mention: Optional[str] = None,
     place: Optional[str] = None,
 ) -> list[str]:
-    """Direct image URLs from Bing image search.
+    """Direct image URLs from Bing image search, ranked by `_web_image_rank`.
 
     must_mention → keep only results whose page title or URL contains every word of it.
     place        → …and at least one distinctive word of this park name.
     """
-    results = await _web_image_results(client, query)
-    return list(dict.fromkeys(
-        r["image"] for r in results if _web_image_keep(r, must_mention, place)))[:max_count]
+    results = [r for r in await _web_image_results(client, query) if _web_image_keep(r, must_mention, place)]
+    return list(dict.fromkeys(r["image"] for r in sorted(results, key=_web_image_rank)))[:max_count]
 
 
 async def _fetch_map_images(
     client: httpx.AsyncClient, location_name: str, lat: float, lng: float, max_count: int = 8
 ) -> list[str]:
-    """Location photos: Bing image search first, Wikimedia Commons as fallback."""
-    return (
-        await _fetch_web_images(client, location_name, max_count, must_mention=location_name)
-        or await _fetch_commons_images(client, location_name, max_count, lat=lat, lng=lng, text_first=True)
+    """Location photos from Bing and Wikimedia Commons, ranked by `_rank_images`.
+
+    Rated Commons photos are searched for separately: a plain search rarely
+    ranks them high enough to be among the candidates.
+    """
+    async def _rated() -> list[str]:
+        names = [location_name]
+        # One word left ("Central", "Superior") is too vague to search on.
+        if len((short := _PARK_SUFFIX.sub("", location_name).strip()).split()) >= 2 and short != location_name:
+            names.append(short)
+        for name in names:
+            if titles := await _commons_text_titles(
+                    client, f'"{name}" filetype:bitmap {_COMMONS_RATED_SEARCH}', max_count):
+                return titles
+        return []
+
+    web, rated, titles = await asyncio.gather(
+        _fetch_web_images(client, location_name, max_count, must_mention=location_name),
+        _rated(),
+        _fetch_commons_titles(client, location_name, max_count * 3, lat=lat, lng=lng, text_first=True),
+        return_exceptions=True,
     )
+    candidates = list(dict.fromkeys(
+        (rated if isinstance(rated, list) else []) + (titles if isinstance(titles, list) else [])))
+    ranked = await _resolve_commons_ranked(client, candidates) if candidates else {}
+    commons = [ranked[t] for t in candidates if t in ranked]
+    return _rank_images(web if isinstance(web, list) else [], commons, max_count)
 
 
 async def _fetch_trail_images(
@@ -1382,16 +1467,24 @@ async def _fetch_trail_images(
     """Trail photos as (urls, commons_titles).
 
     Bing is searched for each name (input name, then the matched OSM name)
-    and must mention the trail. Only when it finds nothing are Commons titles
-    returned, to be resolved in the batched Phase 3 call.
+    and must mention the trail. Commons titles are looked up alongside it and
+    resolved in the batched Phase 3 call.
     """
-    for trail_name in trail_names:
-        stripped = _TRAIL_SUFFIXES.sub("", trail_name).strip() or trail_name
-        urls = await _fetch_web_images(
-            client, f"{trail_name} {location_name}", max_count, must_mention=stripped, place=location_name)
-        if urls:
-            return urls, []
-    return [], await _fetch_trail_image_titles(client, trail_names, location_name, max_count, lat, lng)
+    async def _web() -> list[str]:
+        for trail_name in trail_names:
+            stripped = _TRAIL_SUFFIXES.sub("", trail_name).strip() or trail_name
+            urls = await _fetch_web_images(
+                client, f"{trail_name} {location_name}", max_count, must_mention=stripped, place=location_name)
+            if urls:
+                return urls
+        return []
+
+    urls, titles = await asyncio.gather(
+        _web(),
+        _fetch_trail_image_titles(client, trail_names, location_name, max_count, lat, lng),
+        return_exceptions=True,
+    )
+    return (urls if isinstance(urls, list) else []), (titles if isinstance(titles, list) else [])
 
 
 # ── Wikipedia descriptions ────────────────────────────────────────────────────
@@ -1840,7 +1933,7 @@ def _assemble_trail(
     weather: dict,
     warnings: list[WeatherWarning],
     map_closure: Optional[tuple[date, date]],
-    title_url_map: dict[str, str],
+    title_rank_map: dict[str, tuple[str, int]],
 ) -> TrailDetails:
     tags: dict = data.get("tags", {})
     lines = data.get("lines", [])
@@ -1861,8 +1954,8 @@ def _assemble_trail(
         or data.get("wiki")
         or _trail_overview(trail.name, location_name, activity, distance, unit, gain, difficulty, tags)
     )
-    images = data.get("image_urls") or [
-        url for t in data.get("image_titles", []) if (url := title_url_map.get(t))][:5]
+    commons = [r for t in data.get("image_titles", []) if (r := title_rank_map.get(t))]
+    images = _rank_images(data.get("image_urls", []), commons, 5)
 
     return TrailDetails(
         latitude=data.get("lat"),
@@ -1892,6 +1985,78 @@ def _assemble_trail(
         ),
         media=Media(images=images),
     )
+
+
+# ── Image downloads ───────────────────────────────────────────────────────────
+
+def _folder_name(name: str) -> str:
+    """`name` with characters that are invalid in file names removed."""
+    return re.sub(r'[<>:"/\\|?*\x00-\x1f]', "", name).strip(" .") or "unnamed"
+
+
+async def _download_image(client: httpx.AsyncClient, url: str) -> Optional[tuple[bytes, str]]:
+    """(content, extension) of an image URL, or None if it isn't a usable image.
+
+    Falls back to Bing's cached copy when the original can't be downloaded
+    (e.g. its site is blocked by a firewall).
+    """
+    if downloaded := await _download_one(client, url):
+        return downloaded
+    if cached := _BING_CACHED_COPY.get(url):
+        return await _download_one(client, cached)
+    return None
+
+
+async def _download_one(client: httpx.AsyncClient, url: str) -> Optional[tuple[bytes, str]]:
+    # Wikimedia wants the contact User-Agent; other sites expect a browser.
+    headers = _HEADERS if _host(url).endswith(("wikimedia.org", "wikipedia.org")) else _BROWSER_HEADERS
+    async with _DOWNLOAD_SLOTS:
+        try:
+            resp = await client.get(url, headers=headers)
+        except Exception:
+            return None
+    ext = _IMAGE_EXTENSIONS.get(resp.headers.get("content-type", "").split(";")[0].strip().lower())
+    if resp.status_code != 200 or not ext or len(resp.content) > _MAX_IMAGE_BYTES:
+        return None
+    return resp.content, ext
+
+
+def _image_file_name(url: str, ext: str) -> str:
+    """The image's own file name from its URL, ending in `ext` (the served type)."""
+    name = _THUMB_PREFIX.sub("", urllib.parse.unquote(urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]))
+    stem = _folder_name(Path(name).stem if Path(name).suffix.lower() in _SAVED_IMAGE_SUFFIXES else name)
+    return stem[:150] + ext
+
+
+async def _save_images(client: httpx.AsyncClient, folder: Path, urls: list[str]) -> None:
+    """Save `urls` into `folder` under their original file names.
+
+    Images saved by an earlier call are removed first, so the folder always
+    matches the latest response. Clashing names get " (2)", " (3)", ….
+    """
+    downloads = await asyncio.gather(*[_download_image(client, u) for u in urls])
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.iterdir():
+        if old.is_file() and old.suffix.lower() in _SAVED_IMAGE_SUFFIXES:
+            old.unlink()
+    for url, download in zip(urls, downloads):
+        if not download:
+            continue
+        content, ext = download
+        path = folder / _image_file_name(url, ext)
+        n = 2
+        while path.exists():
+            path = path.with_stem(f"{Path(_image_file_name(url, ext)).stem} ({n})")
+            n += 1
+        path.write_bytes(content)
+
+
+async def _save_all_images(location_name: str, park_urls: list[str], trails: list[tuple[str, list[str]]]) -> None:
+    """Park images into <park>/images, each trail's into <park>/<trail>."""
+    park_dir = IMAGE_DOWNLOAD_DIR / _folder_name(location_name)
+    jobs = [(park_dir / "images", park_urls)] + [(park_dir / _folder_name(name), urls) for name, urls in trails]
+    async with httpx.AsyncClient(timeout=30.0, follow_redirects=True) as client:
+        await asyncio.gather(*[_save_images(client, folder, urls) for folder, urls in jobs])
 
 
 # ── Endpoints ─────────────────────────────────────────────────────────────────
@@ -1937,12 +2102,11 @@ async def get_map_info(request: MapRequest) -> MapResponse:
         )
         trail_data: list[dict] = [r if isinstance(r, dict) else {} for r in trail_results]
 
-        # Phase 3 — resolve the Commons fallback titles of trails Bing
-        # found nothing for in one batched call.
+        # Phase 3 — resolve every trail's Commons titles in one batched call.
         unique_titles = list(dict.fromkeys(t for d in trail_data for t in d.get("image_titles", [])))
-        title_url_map: dict[str, str] = {}
+        title_rank_map: dict[str, tuple[str, int]] = {}
         if unique_titles:
-            title_url_map = await _resolve_commons_urls_mapped(client, unique_titles[:50])
+            title_rank_map = await _resolve_commons_ranked(client, unique_titles[:50])
 
     # ── Assemble map details ───────────────────────────────────────────────────
     overview: Optional[str] = overview_res if isinstance(overview_res, str) else None
@@ -1990,9 +2154,16 @@ async def get_map_info(request: MapRequest) -> MapResponse:
 
     # ── Assemble trails ────────────────────────────────────────────────────────
     trails = [
-        _assemble_trail(t, d, request.location_name, unit, weather, warnings, map_closure, title_url_map)
+        _assemble_trail(t, d, request.location_name, unit, weather, warnings, map_closure, title_rank_map)
         for t, d in zip(request.trails, trail_data)
     ]
+
+    try:
+        await _save_all_images(
+            request.location_name, map_images,
+            [(t.name, td.media.images) for t, td in zip(request.trails, trails)])
+    except OSError:
+        pass  # A full or read-only disk must not fail the request.
 
     return MapResponse(
         location_name=request.location_name,

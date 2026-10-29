@@ -15,8 +15,11 @@ tabs, filled with data pulled live from free/public APIs:
   hours, contact info, amenities, trail geometry and tags (surface,
   difficulty, access restrictions)
 - **Open-Meteo Elevation** — elevation gain along each trail's geometry
-- **Bing image search** — photos of the location and of each trail
-  (scraped results page, no key), with **Wikimedia Commons** as fallback
+- **Bing image search** + **Wikimedia Commons** — photos of the location and
+  of each trail, both always fetched and ranked together by `_rank_images`:
+  community-rated Commons photos (Featured → Quality/Valued → used in a
+  Wikipedia article), then Bing (trusted sites, then large images), then the
+  remaining Commons photos. Bing is a scraped results page, no key
 - **Wikipedia** — overview text for the park (and for well-known trails)
 - **OpenWeatherMap** — current conditions + forecast → weather warnings/tips
 
@@ -76,9 +79,12 @@ admin to review in the UI, not something to publish automatically.
 - `_fetch_weather` — One Call 3.0 (current + 8-day daily + official alerts),
   falling back to free 2.5 `weather` + `forecast`, normalised to
   `{current, days, alerts}`
-- `_fetch_map_images` — Bing search for the location name (result must
-  mention it); else `_fetch_commons_images` (quoted-phrase text search,
-  geosearch as fallback)
+- `_fetch_map_images` — in parallel: Bing search for the location name
+  (result must mention it), a Commons search restricted to rated categories
+  (`_COMMONS_RATED_SEARCH`; retried without a "State Park"-style suffix,
+  `_PARK_SUFFIX`) and `_fetch_commons_titles` (quoted-phrase text search,
+  geosearch as fallback). Commons titles are resolved with their rating tier
+  by `_resolve_commons_ranked`, then merged by `_rank_images`
 - `_wiki_nearby_titles` — Wikipedia geosearch (10 km). Reused for the park
   overview, trail overviews and the City / Region fallback.
 
@@ -97,12 +103,25 @@ instead of failing the request.
      60 m, extended by `_follow_path` until a fork.
   3. In parallel: `_fetch_elevations` (≤100 points resampled along the
      geometry), `_fetch_trail_images` (Bing URLs whose page mentions the
-     trail; else Commons titles from `_fetch_trail_image_titles`), and a Wikipedia summary if a
+     trail, plus Commons titles from `_fetch_trail_image_titles`), and a Wikipedia summary if a
      nearby article title matches the trail name.
 
 ### Phase 3 — one batched Commons call
-Commons fallback titles (trails Bing found nothing for) are deduped and
-resolved in one `_resolve_commons_urls_mapped` call.
+All trails' Commons titles are deduped and resolved, with their rating tier,
+in one `_resolve_commons_ranked` call; `_assemble_trail` merges them with the
+trail's Bing URLs via `_rank_images`.
+
+### After assembly — save images to disk
+`_save_all_images` downloads every image in the response (own client, 6 at a
+time) into `IMAGE_DOWNLOAD_DIR` (default `app/Downloads`):
+`<park>/images/` for the park and `<park>/<trail>/` per trail, each file
+under its original name from the URL (Commons `1280px-` prefixes dropped,
+extension from the served type, clashes get " (2)"). Each call first removes
+the image files already in those folders. When a Bing image's site can't be
+reached (e.g. blocked by a firewall), Bing's own ~474 px cached copy
+(`_BING_CACHED_COPY`, filled from each result's `turl`) is saved under the
+original name instead; other failed or non-image downloads are skipped. The
+response itself is unchanged.
 
 ### Assembly (pure CPU)
 - Map: hours → `_summarise_hours`; season → `_seasonal_closure`; status,
@@ -160,7 +179,8 @@ resolved in one `_resolve_commons_urls_mapped` call.
 | Weather warnings wrong/missing | `_fetch_weather`, `_day_warning_types`, `_weather_warnings` |
 | Overview text wrong | `_fetch_map_overview`, `_title_score`, `_trail_overview` |
 | City / Region wrong | `_city_region` |
-| Images missing/wrong | `_fetch_commons_images`, `_fetch_trail_image_titles`, User-Agent |
+| Images missing/wrong | `_fetch_commons_titles`, `_fetch_trail_image_titles`, `_web_image_keep`, User-Agent |
+| Image order wrong | `_rank_images`, `_COMMONS_RATED`, `_web_image_rank`, `_TRUSTED_IMAGE_HOST` |
 | Slow requests | Usually Overpass (large parks / trails without coordinates) |
 
 ## Endpoints

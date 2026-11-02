@@ -17,9 +17,10 @@ tabs, filled with data pulled live from free/public APIs:
 - **Open-Meteo Elevation** — elevation gain along each trail's geometry
 - **Bing image search** + **Wikimedia Commons** — photos of the location and
   of each trail, both always fetched and ranked together by `_rank_images`:
-  community-rated Commons photos (Featured → Quality/Valued → used in a
-  Wikipedia article), then Bing (trusted sites, then large images), then the
-  remaining Commons photos. Bing is a scraped results page, no key
+  community-rated Commons photos (Featured → Quality/Valued), then Bing in
+  Bing's own order (one URL per photo, `_image_key`), then the remaining
+  Commons photos (used in a Wikipedia article first) — 20 for the park, 10
+  per trail. Bing is a scraped results page, no key
 - **Wikipedia** — overview text for the park (and for well-known trails)
 - **OpenWeatherMap** — current conditions + forecast → weather warnings/tips
 
@@ -103,7 +104,9 @@ instead of failing the request.
      60 m, extended by `_follow_path` until a fork.
   3. In parallel: `_fetch_elevations` (≤100 points resampled along the
      geometry), `_fetch_trail_images` (Bing URLs whose page mentions the
-     trail, plus Commons titles from `_fetch_trail_image_titles`), and a Wikipedia summary if a
+     trail and either two distinctive words of the park name or the park's
+     state — searched with the park name, then the state — plus Commons
+     titles from `_fetch_trail_image_titles`), and a Wikipedia summary if a
      nearby article title matches the trail name.
 
 ### Phase 3 — one batched Commons call
@@ -157,6 +160,8 @@ response itself is unchanged.
   accepted as the article for "Lake Bronson State Park".
 - **Trail image geosearch only runs with trail coordinates** (300 m radius);
   park-centre geosearch would give every trail the same park-wide photos.
+- **Commons reports overload as HTTP 200** with `cirrussearch-too-busy-error`;
+  `_commons_get` retries it, otherwise busy searches look like "no photos".
 - **Commons text search is quoted** — unquoted, it returns scanned
   documents that merely mention the place name.
 - **Lookup tables** (`_AMENITY_LABEL`, `_SAC_DIFFICULTY`, `_TRAIL_ACTIVITY`,
@@ -180,7 +185,7 @@ response itself is unchanged.
 | Overview text wrong | `_fetch_map_overview`, `_title_score`, `_trail_overview` |
 | City / Region wrong | `_city_region` |
 | Images missing/wrong | `_fetch_commons_titles`, `_fetch_trail_image_titles`, `_web_image_keep`, User-Agent |
-| Image order wrong | `_rank_images`, `_COMMONS_RATED`, `_web_image_rank`, `_TRUSTED_IMAGE_HOST` |
+| Image order wrong | `_rank_images`, `_COMMONS_RATED`, `_image_key` (duplicates) |
 | Slow requests | Usually Overpass (large parks / trails without coordinates) |
 
 ## Endpoints

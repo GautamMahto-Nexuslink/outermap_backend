@@ -1,0 +1,646 @@
+{
+  "location_name": "Afton State Park",
+  "latitude": 44.8625,
+  "longitude": -92.7836,
+  "is_indoors": false,
+  "map_details": {
+    "basic_info": {
+      "map_name": "Afton State Park",
+      "current_map_status": "Open",
+      "open_time": null,
+      "close_time": null,
+      "select_days": "All Days",
+      "city_region": null,
+      "state_province": null,
+      "country": null,
+      "contact_mobile": null,
+      "contact_email": null,
+      "website": null,
+      "metric_distance": "Kilometers",
+      "detailed_overview": "Afton State Park is a state park of Minnesota, USA, on the St. Croix River in Washington County. Its hiking trails offer views of the river, rolling glacial moraine, and bluffland it preserves. It is a popular place for birdwatching, picnics, camping, and other typical outdoor recreational activities. To deter overuse, there is no vehicle access to the camping area or swimming beach.",
+      "hours": []
+    },
+    "map_amenities": [],
+    "permits": [],
+    "safety_and_alerts": {
+      "seasonal_closures": {
+        "start_date": null,
+        "end_date": null,
+        "published": false
+      },
+      "weather_warnings": [
+        {
+          "date": "2026-11-02T00:00",
+          "alert_types": [
+            "Heavy Rain"
+          ],
+          "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+          "severity": "medium",
+          "published": false
+        }
+      ],
+      "safety_tips": {
+        "text": "No drinking water is mapped here — bring enough water with you.\nNo restrooms are mapped here — plan accordingly.\nStay on marked trails, carry a map and tell someone your plans; mobile coverage may be limited.",
+        "published": false
+      },
+      "advisory_tips": {
+        "text": "",
+        "published": false
+      }
+    },
+    "media": {
+      "images": [
+        "https://upload.wikimedia.org/wikipedia/commons/d/d8/Afton_State_Park_Beach.JPG",
+        "https://upload.wikimedia.org/wikipedia/commons/7/7f/AftonStateParkStCroixRiver.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/7/73/Afton_State_Park_visitor_center.JPG",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/a4/e6/64/caption.jpg?w=1200&h=1200&s=1",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/f7/51/29/afton-state-park.jpg?w=1400&h=1400&s=1",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/d5/2c/85/img-20160904-125952-largejpg.jpg?w=1200&h=-1&s=1",
+        "https://www.alltrails.com/_next/image?url=https:%2F%2Fimages.alltrails.com%2FeyJidWNrZXQiOiJhc3NldHMuYWxsdHJhaWxzLmNvbSIsImtleSI6InVwbG9hZHMvcGhvdG8vaW1hZ2UvMzY3Nzk5NDUvZWI1NjhkYzA2ZWUyNmQyNjRiODU0ZmE3YjZjNTNmYzYuanBnIiwiZWRpdHMiOnsidG9Gb3JtYXQiOiJqcGVnIiwicmVzaXplIjp7IndpZHRoIjoxMDgwLCJoZWlnaHQiOjcwMCwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsLCJqcGVnIjp7InRyZWxsaXNRdWFudGlzYXRpb24iOnRydWUsIm92ZXJzaG9vdERlcmluZ2luZyI6dHJ1ZSwib3B0aW1pc2VTY2FucyI6dHJ1ZSwicXVhbnRpc2F0aW9uVGFibGUiOjN9fX0%3D&w=3840&q=75",
+        "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/a4/e6/61/caption.jpg?w=1100&h=1100&s=1",
+        "https://mntrips.com/wp-content/uploads/2020/08/minnesota-afton-state-park-swimming.jpg",
+        "https://cdn.backpacker.com/wp-content/uploads/2013/09/beach-2.jpg?width=3840&auto=webp&quality=75&fit=cover",
+        "https://images.squarespace-cdn.com/content/v1/5ba2ec4c365f02a2a82230da/1642882439803-8B0PVX7OKEMMYOTE55BL/IMG_7643.jpg?format=2500w",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Afton_State_Park_in_Afton%2C_Minnesota.jpg/1280px-Afton_State_Park_in_Afton%2C_Minnesota.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/110611-F-VK102-512_%285880434985%29.jpg/1280px-110611-F-VK102-512_%285880434985%29.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Afton_State_Park_Hiking_Trail%2C_Winter_in_Minnesota_%2827514637939%29.jpg/1280px-Afton_State_Park_Hiking_Trail%2C_Winter_in_Minnesota_%2827514637939%29.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/5/5b/Afton_State_Park_trail.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Snowy_Afton_State_Park%2C_Minnesota_%2839159269222%29.jpg/1280px-Snowy_Afton_State_Park%2C_Minnesota_%2839159269222%29.jpg"
+      ]
+    }
+  },
+  "trails": [
+    {
+      "latitude": 44.8625,
+      "longitude": -92.7836,
+      "osm_match": "North River Trail",
+      "basic_info": {
+        "trail_name": "North River Trail",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "North River Trail is a 0.64-km moderate hiking trail in Afton State Park. The surface is mostly compacted. It has about 38 m of elevation gain.",
+        "synonyms": [
+          "North River"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 0.64,
+        "unit": "kilometers",
+        "estimated_duration_min": 13,
+        "elevation_gain_m": 38,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No horses allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 13 min and carry at least 0.5 L of water per person.\nThe surface is compacted — use suitable footwear.\nShared with cyclists — keep right and listen for bikes.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://assets.hiiker.app/nkvygvr6bzoea36hgwhxwro1s5l1",
+          "https://assets.hiiker.app/vl7oehzcvw3ylp9wn0jgowe6isjr",
+          "https://www.briandearth.com/home/wp-content/uploads/2023/09/afton-north-south-river-loop-trails.png"
+        ]
+      }
+    },
+    {
+      "latitude": 44.855,
+      "longitude": -92.78,
+      "osm_match": "South River Trail",
+      "basic_info": {
+        "trail_name": "South River Trail",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "South River Trail is a 1.94-km easy hiking trail in Afton State Park. The surface is mostly fine gravel. It has about 179 m of elevation gain.",
+        "synonyms": [
+          "South River"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 1.94,
+        "unit": "kilometers",
+        "estimated_duration_min": 47,
+        "elevation_gain_m": 179,
+        "difficulty_level": "Easy"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 47 min and carry at least 0.5 L of water per person.\nThe surface is fine gravel — use suitable footwear.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://i.pinimg.com/originals/09/7f/20/097f2067d043e78806b22f03fc5325b3.jpg",
+          "https://www.briandearth.com/home/wp-content/uploads/2023/09/37970B2D-3FFE-40CE-919D-7A55414934B4.jpg",
+          "https://assets.hiiker.app/nkvygvr6bzoea36hgwhxwro1s5l1",
+          "https://assets.hiiker.app/yxdio4klx3c9etp8bgk0q32spwn9",
+          "https://www.briandearth.com/home/wp-content/uploads/2023/09/afton-north-south-river-loop-trails.png"
+        ]
+      }
+    },
+    {
+      "latitude": 44.866,
+      "longitude": -92.78,
+      "osm_match": "Prairie Loop",
+      "basic_info": {
+        "trail_name": "Prairie Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Horseback Riding",
+        "detailed_overview": "Prairie Loop is a 3.33-km moderate horseback riding trail in Afton State Park. The surface is mostly grass. It has about 51 m of elevation gain.",
+        "synonyms": [
+          "Prairie"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 3.33,
+        "unit": "kilometers",
+        "estimated_duration_min": 36,
+        "elevation_gain_m": 51,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 36 min and carry at least 0.5 L of water per person.\nThe surface is grass — use suitable footwear.\nHorses may use this trail — yield to riders.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://assets.hiiker.app/3lkogjasdh4xlwx4pnimqctam1ho",
+          "https://assets.hiiker.app/7x968w9yqqp1xzarceommy0l89p7",
+          "https://assets.hiiker.app/794kxy5cugrqjiszen4thh8v7yu6",
+          "https://assets.hiiker.app/7swwmx1yhbwgt2x0a62j7joncmhx",
+          "https://i.pinimg.com/736x/26/9d/3e/269d3e1c6a4d7b43e5785697f83fef77.jpg"
+        ]
+      }
+    },
+    {
+      "latitude": 44.857,
+      "longitude": -92.79,
+      "osm_match": "Trout Brook Loop",
+      "basic_info": {
+        "trail_name": "Trout Brook Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Trout Brook Loop is a 2.32-km hard hiking trail in Afton State Park. The surface is mostly ground. It has about 149 m of elevation gain.",
+        "synonyms": [
+          "Trout Brook"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 2.32,
+        "unit": "kilometers",
+        "estimated_duration_min": 50,
+        "elevation_gain_m": 149,
+        "difficulty_level": "Hard"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 50 min and carry at least 0.5 L of water per person.\nThe surface is ground — use suitable footwear.\nThis is a demanding trail — make sure your fitness and gear match the route.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://i.ytimg.com/vi/rfqg1YtFaAs/maxresdefault.jpg",
+          "https://images.squarespace-cdn.com/content/v1/5ba2ec4c365f02a2a82230da/1643159124550-32Y0OXJX5V7985U7WUIX/IMG_7683.jpg",
+          "https://images.squarespace-cdn.com/content/v1/5ba2ec4c365f02a2a82230da/1643159046942-JTPHI6YRUZ9JDJTPJ294/IMG_7675.jpg",
+          "https://images.squarespace-cdn.com/content/v1/5ba2ec4c365f02a2a82230da/1643159200920-4T2Z9TYP6C9B3X73RW1E/IMG_7691.jpg",
+          "https://mntrails.com/wp-content/uploads/2020/12/Afton-State-Park-Winter-Walk.jpg"
+        ]
+      }
+    },
+    {
+      "latitude": 44.8525,
+      "longitude": -92.783,
+      "osm_match": "Deer Valley Loop",
+      "basic_info": {
+        "trail_name": "Deer Valley Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Deer Valley Loop is a 3.63-km moderate hiking trail in Afton State Park. The surface is mostly ground. It has about 124 m of elevation gain.",
+        "synonyms": [
+          "Deer Valley"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 3.63,
+        "unit": "kilometers",
+        "estimated_duration_min": 67,
+        "elevation_gain_m": 124,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles, horses allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 1 h 7 min and carry at least 1 L of water per person.\nThe surface is ground — use suitable footwear.\nThe trail is not lit — plan to finish before dark.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 44.8534,
+      "longitude": -92.7758,
+      "osm_match": "Interpretive Trail",
+      "basic_info": {
+        "trail_name": "Interpretive Trail Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Interpretive Trail Loop is a 0.69-km easy hiking trail in Afton State Park. The surface is mostly paved. It has about 7 m of elevation gain.",
+        "synonyms": [
+          "Interpretive Trail"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 0.69,
+        "unit": "kilometers",
+        "estimated_duration_min": 11,
+        "elevation_gain_m": 7,
+        "difficulty_level": "Easy"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 11 min and carry at least 0.5 L of water per person.\nThe surface is paved — use suitable footwear.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 44.866,
+      "longitude": -92.787,
+      "osm_match": "Bobolink Loop",
+      "basic_info": {
+        "trail_name": "Bobolink Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Horseback Riding",
+        "detailed_overview": "Bobolink Loop is a 2.49-km moderate horseback riding trail in Afton State Park. The surface is mostly grass. It has about 46 m of elevation gain.",
+        "synonyms": [
+          "Bobolink"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 2.49,
+        "unit": "kilometers",
+        "estimated_duration_min": 28,
+        "elevation_gain_m": 46,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 28 min and carry at least 0.5 L of water per person.\nThe surface is grass — use suitable footwear.\nHorses may use this trail — yield to riders.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 44.869,
+      "longitude": -92.79,
+      "osm_match": "Oliver Charley Trail",
+      "basic_info": {
+        "trail_name": "Oliver Charley Trail",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Oliver Charley Trail is a 1.28-km moderate hiking trail in Afton State Park. The surface is mostly unpaved.",
+        "synonyms": [
+          "Oliver Charley"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 1.28,
+        "unit": "kilometers",
+        "estimated_duration_min": 19,
+        "elevation_gain_m": null,
+        "difficulty_level": "Moderate"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles, horses allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 19 min and carry at least 0.5 L of water per person.\nThe surface is unpaved — use suitable footwear.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 44.858,
+      "longitude": -92.786,
+      "osm_match": null,
+      "basic_info": {
+        "trail_name": "Oak Savannah Loop",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Oak Savannah Loop is an easy hiking trail in Afton State Park.",
+        "synonyms": [
+          "Oak Savannah"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": null,
+        "unit": "kilometers",
+        "estimated_duration_min": null,
+        "elevation_gain_m": null,
+        "difficulty_level": "Easy"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [],
+        "safety_tips": {
+          "text": "",
+          "published": false
+        }
+      },
+      "media": {
+        "images": []
+      }
+    },
+    {
+      "latitude": 44.859,
+      "longitude": -92.779,
+      "osm_match": "Campground Trail",
+      "basic_info": {
+        "trail_name": "Campground Trail",
+        "trail_status": "Open",
+        "associated_map": "Afton State Park",
+        "activity_type": "Hiking",
+        "detailed_overview": "Campground Trail is a 1.21-km easy hiking trail in Afton State Park. The surface is mostly compacted.",
+        "synonyms": [
+          "Campground"
+        ],
+        "trail_visibility": true
+      },
+      "metrics": {
+        "distance": 1.21,
+        "unit": "kilometers",
+        "estimated_duration_min": 18,
+        "elevation_gain_m": null,
+        "difficulty_level": "Easy"
+      },
+      "safety_and_alerts": {
+        "seasonal_closures": {
+          "start_date": null,
+          "end_date": null,
+          "published": false
+        },
+        "weather_warnings": [
+          {
+            "date": "2026-11-02T00:00",
+            "alert_types": [
+              "Heavy Rain"
+            ],
+            "message": "Forecast: High 14°C / low 11°C, wind up to 8 m/s, 17.0 mm rain.",
+            "severity": "medium",
+            "published": false
+          }
+        ],
+        "trail_alerts": [
+          {
+            "alert_type": "Use Restriction",
+            "note": "No bicycles allowed.",
+            "published": false
+          }
+        ],
+        "safety_tips": {
+          "text": "Allow about 18 min and carry at least 0.5 L of water per person.\nThe surface is compacted — use suitable footwear.",
+          "published": false
+        }
+      },
+      "media": {
+        "images": [
+          "https://photos.thedyrt.com/photo/media/minnesota-afton-state-park_6e1fb18f-08d7-4ab0-a07d-38e4142ec5d4.jpg?width=4640&crop=1:1%2Csmart&format=auto",
+          "https://photos.thedyrt.com/photo/640090/media/minnesota-afton-state-park_12a11768-c9e1-4564-9ad5-008f7eaf1dcf.jpg?format=auto&dpr=1",
+          "https://www.aftontrailrun.com/wp-content/uploads/The-New-Campground-Hill-Trail-at-Afton-State-Park-Photo-Credit-John-Storkamp.jpg",
+          "https://photos.thedyrt.com/photo/37312/photo/minnesota-afton-state-park_edef6eb6bd56366c1832d6bc3a5d4da9.jpg?format=auto",
+          "https://photos.thedyrt.com/photo/media/minnesota-afton-state-park_0c8223ad-9001-45ca-9b5e-197dd3678cd2.jpg?width=1482&crop=1:1%2Csmart&format=auto"
+        ]
+      }
+    }
+  ]
+}

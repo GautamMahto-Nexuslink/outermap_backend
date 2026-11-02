@@ -1,0 +1,1631 @@
+{
+  "location_name": "Split Rock Lighthouse State Park",
+  "latitude": 47.1929391,
+  "longitude": -91.4059445,
+  "is_indoors": false,
+  "trails": [
+    { "name": "Little Two Harbors Trail", "lat": 47.200907, "lng": -91.367727 },
+    { "name": "Gitchi-Gami State Trail", "lat": 47.192481, "lng": -91.388429 },
+    { "name": "Superior Hiking Trail", "lat": 47.195748, "lng": -91.412888 },
+    { "name": "Day Hill Trail", "lat": 47.19492, "lng": -91.383208 },
+    { "name": "Corundum Mine Trail", "lat": 47.186154, "lng": -91.397512 },
+    { "name": "Merrill Logging Trail", "lat": 47.189537, "lng": -91.401307 },
+    { "name": "Superior Hiking Spur Trail", "lat": 47.184729, "lng": -91.412688 }
+  ]
+}
+
+#Gooseberry Falls State Park
+
+{
+  "location_name": "Gooseberry Falls State Park",
+  "latitude": 47.1451195,
+  "longitude": -91.4747616,
+  "is_indoors": false,
+  "trails": [
+    { "name": "Fifth Falls Trail", "lat": 47.145614, "lng": -91.475376 },
+    { "name": "River View Trail", "lat": 47.141965, "lng": -91.467691 },
+    { "name": "Gitchi Gummi Trail", "lat": 47.144034, "lng": -91.461457 },
+    { "name": "Gitchi-Gami State Trail", "lat": 47.138522, "lng": -91.464591 },
+    { "name": "Superior Hiking Trail", "lat": 47.148086, "lng": -91.463279 },
+    { "name": "Superior Hiking Trail - Spur Trail", "lat": 47.146068, "lng": -91.472257 }
+  ]
+}
+
+
+#Buttermilk Falls State Park
+
+
+{
+  "location_name": "Buttermilk Falls State Park",
+  "latitude": 42.417700,
+  "longitude": -76.523400,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Gorge Trail",
+      "lat": 42.413900,
+      "lng": -76.523400
+    },
+    {
+      "name": "Rim Trail",
+      "lat": 42.414800,
+      "lng": -76.525000
+    },
+    {
+      "name": "Bear Trail",
+      "lat": 42.417000,
+      "lng": -76.520500
+    },
+    {
+      "name": "Lake Treman Trail",
+      "lat": 42.422000,
+      "lng": -76.517000
+    },
+    {
+      "name": "Larch Meadow Trail",
+      "lat": 42.409500,
+      "lng": -76.522000
+    },
+    {
+      "name": "Owl Creek Trail",
+      "lat": 42.415500,
+      "lng": -76.519000
+    },
+    {
+      "name": "Finger Lakes Trail",
+      "lat": 42.420000,
+      "lng": -76.513500
+    }
+  ]
+}
+
+#Earl W Brydges State Park 
+
+
+{
+  "location_name": "Earl W. Brydges Artpark State Park",
+  "latitude": 43.168255,
+  "longitude": -79.045052,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Upper Gorge Trail",
+      "lat": 43.167500,
+      "lng": -79.044500
+    },
+    {
+      "name": "River's Edge Trail",
+      "lat": 43.164800,
+      "lng": -79.044000
+    },
+    {
+      "name": "Woods Trail",
+      "lat": 43.165500,
+      "lng": -79.047000
+    },
+    {
+      "name": "River Trail",
+      "lat": 43.163800,
+      "lng": -79.046000
+    },
+    {
+      "name": "Artpark Gorge Connector Trail",
+      "lat": 43.168000,
+      "lng": -79.043000
+    },
+    {
+      "name": "Niagara Gorge Rim Trail",
+      "lat": 43.170000,
+      "lng": -79.041500
+    }
+  ]
+}
+
+
+#Mount Tom Reservation Park
+
+
+{
+  "location_name": "Mount Tom State Reservation",
+  "latitude": 42.2625907,
+  "longitude": -72.631479,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Bray Loop Trail",
+      "lat": 42.268911,
+      "lng": -72.616636
+    },
+    {
+      "name": "D.O.C. Trail",
+      "lat": 42.242050,
+      "lng": -72.629948
+    },
+    {
+      "name": "Mount Tom Trail",
+      "lat": 42.248829,
+      "lng": -72.633514
+    },
+    {
+      "name": "Middle Loop Trail",
+      "lat": 42.258507,
+      "lng": -72.634442
+    },
+    {
+      "name": "Mt. Tom Traverse",
+      "lat": 42.235956,
+      "lng": -72.650932
+    },
+    {
+      "name": "Reservation Road Trail",
+      "lat": 42.269169,
+      "lng": -72.616464
+    },
+    {
+      "name": "Quarry Trail",
+      "lat": 42.258507,
+      "lng": -72.634442
+    },
+    {
+      "name": "Keystone Trail",
+      "lat": 42.258507,
+      "lng": -72.634442
+    },
+    {
+      "name": "Kay Bee Trail",
+      "lat": 42.268911,
+      "lng": -72.616636
+    },
+    {
+      "name": "Lost Boulder Trail",
+      "lat": 42.2625907,
+      "lng": -72.631479
+    }
+  ]
+}
+#CherryPlain State Park
+
+{
+  "location_name": "Cherry Plain State Park",
+  "latitude": 42.61972,
+  "longitude": -73.41222,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Canyon Trail",
+      "lat": 42.61680,
+      "lng": -73.40880
+    },
+    {
+      "name": "Charcoal Trail",
+      "lat": 42.61520,
+      "lng": -73.41500
+    },
+    {
+      "name": "Charcoal Kiln Trail",
+      "lat": 42.61700,
+      "lng": -73.41600
+    },
+    {
+      "name": "Deer Run",
+      "lat": 42.61450,
+      "lng": -73.41050
+    },
+    {
+      "name": "Escarpment Trail",
+      "lat": 42.62200,
+      "lng": -73.41700
+    },
+    {
+      "name": "Lakeside Trail",
+      "lat": 42.62000,
+      "lng": -73.41100
+    },
+    {
+      "name": "Mill Pond Trail",
+      "lat": 42.62300,
+      "lng": -73.40500
+    },
+    {
+      "name": "North-by-Northwest Trail",
+      "lat": 42.62500,
+      "lng": -73.41000
+    },
+    {
+      "name": "Red Trail",
+      "lat": 42.61800,
+      "lng": -73.40700
+    },
+    {
+      "name": "Waterfalls Trail",
+      "lat": 42.62400,
+      "lng": -73.41200
+    }
+  ]
+}
+
+#Allan H Treman State Marine Park
+
+{
+  "location_name": "Allan H. Treman State Marine Park",
+  "latitude": 42.45913,
+  "longitude": -76.51687,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Cayuga Waterfront Trail",
+      "lat": 42.461728,
+      "lng": -76.516084
+    },
+    {
+      "name": "Marina Waterfront Trail",
+      "lat": 42.45834,
+      "lng": -76.51463
+    },
+    {
+      "name": "Cayuga Lake Shoreline Trail",
+      "lat": 42.46050,
+      "lng": -76.51750
+    },
+    {
+      "name": "Hog Hole Wetland Trail",
+      "lat": 42.46300,
+      "lng": -76.51350
+    },
+    {
+      "name": "Cass Park Connector Trail",
+      "lat": 42.45750,
+      "lng": -76.51250
+    }
+  ]
+}
+
+
+#Allegany State Park
+
+{
+  "location_name": "Allegany State Park",
+  "latitude": 42.05333,
+  "longitude": -78.80972,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Beehunter Trail",
+      "lat": 42.06000,
+      "lng": -78.79000
+    },
+    {
+      "name": "Flagg Trail",
+      "lat": 42.08000,
+      "lng": -78.83000
+    },
+    {
+      "name": "Osgood Trail",
+      "lat": 42.04500,
+      "lng": -78.82000
+    },
+    {
+      "name": "Bear Caves - Mount Seneca Trail",
+      "lat": 42.02500,
+      "lng": -78.78000
+    },
+    {
+      "name": "Bear Springs Trail",
+      "lat": 42.03500,
+      "lng": -78.79500
+    },
+    {
+      "name": "Blacksnake Mountain Trail",
+      "lat": 42.06500,
+      "lng": -78.85000
+    },
+    {
+      "name": "North Country Trail",
+      "lat": 42.07000,
+      "lng": -78.81500
+    },
+    {
+      "name": "Red House Lake Walking Path",
+      "lat": 42.09500,
+      "lng": -78.74400
+    },
+    {
+      "name": "Quaker Lake Trail",
+      "lat": 42.01000,
+      "lng": -78.82000
+    },
+    {
+      "name": "Thunder Rocks Trail",
+      "lat": 42.08500,
+      "lng": -78.77500
+    }
+  ]
+}
+
+#Ames Nowell State Park
+
+{
+  "location_name": "Allegany State Park",
+  "latitude": 42.05333,
+  "longitude": -78.80972,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Beehunter Trail",
+      "lat": 42.06000,
+      "lng": -78.79000
+    },
+    {
+      "name": "Flagg Trail",
+      "lat": 42.08000,
+      "lng": -78.83000
+    },
+    {
+      "name": "Osgood Trail",
+      "lat": 42.04500,
+      "lng": -78.82000
+    },
+    {
+      "name": "Bear Caves - Mount Seneca Trail",
+      "lat": 42.02500,
+      "lng": -78.78000
+    },
+    {
+      "name": "Bear Springs Trail",
+      "lat": 42.03500,
+      "lng": -78.79500
+    },
+    {
+      "name": "Blacksnake Mountain Trail",
+      "lat": 42.06500,
+      "lng": -78.85000
+    },
+    {
+      "name": "North Country Trail",
+      "lat": 42.07000,
+      "lng": -78.81500
+    },
+    {
+      "name": "Red House Lake Walking Path",
+      "lat": 42.09500,
+      "lng": -78.74400
+    },
+    {
+      "name": "Quaker Lake Trail",
+      "lat": 42.01000,
+      "lng": -78.82000
+    },
+    {
+      "name": "Thunder Rocks Trail",
+      "lat": 42.08500,
+      "lng": -78.77500
+    }
+  ]
+}
+
+
+#Ames Nowell State Park
+
+
+{
+  "location_name": "Ames Nowell State Park",
+  "latitude": 42.1160707,
+  "longitude": -70.9849663,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "West Trail",
+      "lat": 42.115200,
+      "lng": -70.989200
+    },
+    {
+      "name": "East Trail",
+      "lat": 42.116800,
+      "lng": -70.980800
+    },
+    {
+      "name": "Cleveland Pond Trail",
+      "lat": 42.117500,
+      "lng": -70.985000
+    },
+    {
+      "name": "North Woodland Trail",
+      "lat": 42.121000,
+      "lng": -70.985500
+    },
+    {
+      "name": "South Woodland Trail",
+      "lat": 42.111500,
+      "lng": -70.986000
+    },
+    {
+      "name": "Pond Loop Trail",
+      "lat": 42.117000,
+      "lng": -70.987500
+    },
+    {
+      "name": "Wetland Boardwalk Trail",
+      "lat": 42.119000,
+      "lng": -70.982500
+    },
+    {
+      "name": "Linwood Street Trail",
+      "lat": 42.113500,
+      "lng": -70.983500
+    },
+    {
+      "name": "Cushing Pond Trail",
+      "lat": 42.122000,
+      "lng": -70.989000
+    },
+    {
+      "name": "Boundary Trail",
+      "lat": 42.114000,
+      "lng": -70.991000
+    }
+  ]
+}
+
+#Appalachian Trail in Massachusetts
+
+{
+  "location_name": "Appalachian Trail in Massachusetts",
+  "latitude": 42.2625,
+  "longitude": -73.1800,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Appalachian Trail - Mount Everett",
+      "lat": 42.1040,
+      "lng": -73.4350
+    },
+    {
+      "name": "Appalachian Trail - Jug End",
+      "lat": 42.1170,
+      "lng": -73.4100
+    },
+    {
+      "name": "Appalachian Trail - East Mountain",
+      "lat": 42.1800,
+      "lng": -73.3400
+    },
+    {
+      "name": "Appalachian Trail - Tyringham Cobble",
+      "lat": 42.2880,
+      "lng": -73.1560
+    },
+    {
+      "name": "Appalachian Trail - Upper Goose Pond",
+      "lat": 42.3200,
+      "lng": -73.1500
+    },
+    {
+      "name": "Appalachian Trail - October Mountain",
+      "lat": 42.3600,
+      "lng": -73.1800
+    },
+    {
+      "name": "Appalachian Trail - Warner Hill",
+      "lat": 42.4250,
+      "lng": -73.2000
+    },
+    {
+      "name": "Appalachian Trail - Cheshire",
+      "lat": 42.5600,
+      "lng": -73.1600
+    },
+    {
+      "name": "Appalachian Trail - Mount Greylock",
+      "lat": 42.6370,
+      "lng": -73.1660
+    },
+    {
+      "name": "Appalachian Trail - Mount Williams",
+      "lat": 42.6750,
+      "lng": -73.1700
+    },
+    {
+      "name": "Appalachian Trail - Pine Cobble",
+      "lat": 42.7120,
+      "lng": -73.1850
+    },
+    {
+      "name": "Appalachian Trail - Vermont Border",
+      "lat": 42.7470,
+      "lng": -73.2200
+    }
+  ]
+}
+
+
+#Niagara Gorge State Parks
+
+
+{
+  "location_name": "Niagara Gorge State Parks",
+  "latitude": 43.125000,
+  "longitude": -79.054000,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Niagara Scenic Parkway Trail",
+      "lat": 43.104500,
+      "lng": -79.061000
+    },
+    {
+      "name": "Niagara Gorge Rim Trail",
+      "lat": 43.119640,
+      "lng": -79.062302
+    },
+    {
+      "name": "Schoellkopf Power Station Trail",
+      "lat": 43.096500,
+      "lng": -79.061500
+    },
+    {
+      "name": "Great Gorge Railway Trail",
+      "lat": 43.108500,
+      "lng": -79.059000
+    },
+    {
+      "name": "Whirlpool Rapids Trail",
+      "lat": 43.119000,
+      "lng": -79.064000
+    },
+    {
+      "name": "Devil's Hole Trail",
+      "lat": 43.133179,
+      "lng": -79.046173
+    },
+    {
+      "name": "Artpark Gorge Trail",
+      "lat": 43.171000,
+      "lng": -79.046000
+    },
+    {
+      "name": "River's Edge Trail",
+      "lat": 43.169000,
+      "lng": -79.043500
+    },
+    {
+      "name": "Shoreline Trail",
+      "lat": 43.112000,
+      "lng": -79.055000
+    }
+  ]
+}
+
+
+#Ashland State Park 
+
+{
+  "location_name": "Ashland State Park",
+  "latitude": 42.232241,
+  "longitude": -71.468609,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Ashland Reservoir Loop Trail",
+      "lat": 42.232241,
+      "lng": -71.468609
+    },
+    {
+      "name": "North Shore Trail",
+      "lat": 42.238000,
+      "lng": -71.468000
+    },
+    {
+      "name": "South Shore Trail",
+      "lat": 42.226500,
+      "lng": -71.468500
+    },
+    {
+      "name": "East Shore Trail",
+      "lat": 42.232000,
+      "lng": -71.460500
+    },
+    {
+      "name": "West Shore Trail",
+      "lat": 42.232500,
+      "lng": -71.477000
+    },
+    {
+      "name": "Spring Street Trail",
+      "lat": 42.230500,
+      "lng": -71.463000
+    },
+    {
+      "name": "Dam Access Trail",
+      "lat": 42.233500,
+      "lng": -71.470000
+    }
+  ]
+}
+
+#ashuwillticook rail trail
+
+{
+  "location_name": "Ashuwillticook Rail Trail",
+  "latitude": 42.488899,
+  "longitude": -73.203610,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Ashuwillticook Rail Trail - Pittsfield Section",
+      "lat": 42.47949,
+      "lng": -73.20732
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Lanesborough Section",
+      "lat": 42.488899,
+      "lng": -73.203610
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Berkshire Mall Road",
+      "lat": 42.4888,
+      "lng": -73.2036
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Cheshire Reservoir",
+      "lat": 42.55435,
+      "lng": -73.16558
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Farnams Road",
+      "lat": 42.5386,
+      "lng": -73.1829
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Railroad Street",
+      "lat": 42.5613,
+      "lng": -73.1578
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Russell Field",
+      "lat": 42.6171,
+      "lng": -73.1254
+    },
+    {
+      "name": "Ashuwillticook Rail Trail - Adams Visitor Center",
+      "lat": 42.6245,
+      "lng": -73.1183
+    }
+  ]
+}
+
+#Bayard Cutting Arboretum State park
+
+{
+  "location_name": "Bayard Cutting Arboretum State Park",
+  "latitude": 40.735861,
+  "longitude": -73.162361,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "River Walk Trail",
+      "lat": 40.733900,
+      "lng": -73.164000
+    },
+    {
+      "name": "Woodland Trail",
+      "lat": 40.737000,
+      "lng": -73.166000
+    },
+    {
+      "name": "Main Arboretum Walk",
+      "lat": 40.735861,
+      "lng": -73.162361
+    },
+    {
+      "name": "Connetquot River Trail",
+      "lat": 40.731500,
+      "lng": -73.165000
+    },
+    {
+      "name": "Meadow Walk",
+      "lat": 40.738000,
+      "lng": -73.160000
+    },
+    {
+      "name": "Garden Walk",
+      "lat": 40.736500,
+      "lng": -73.159000
+    },
+    {
+      "name": "Four Seasons Garden Walk",
+      "lat": 40.737200,
+      "lng": -73.161000
+    },
+    {
+      "name": "Upper Carriage House Walk",
+      "lat": 40.739000,
+      "lng": -73.160500
+    }
+  ]
+}
+
+#Bear Mountain State Park
+
+{
+  "location_name": "Bear Mountain State Park",
+  "latitude": 41.31294,
+  "longitude": -73.98895,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Appalachian Trail",
+      "lat": 41.31200,
+      "lng": -73.98800
+    },
+    {
+      "name": "Major Welch Trail",
+      "lat": 41.30850,
+      "lng": -73.98950
+    },
+    {
+      "name": "Suffern Bear Mountain Trail",
+      "lat": 41.31600,
+      "lng": -73.99500
+    },
+    {
+      "name": "Ramapo-Dunderberg Trail",
+      "lat": 41.32300,
+      "lng": -73.98000
+    },
+    {
+      "name": "Cornell Mine Trail",
+      "lat": 41.31900,
+      "lng": -73.97800
+    },
+    {
+      "name": "Popolopen Gorge Trail",
+      "lat": 41.32700,
+      "lng": -73.99100
+    },
+    {
+      "name": "Brooks Lake Trail",
+      "lat": 41.30600,
+      "lng": -73.98400
+    },
+    {
+      "name": "Fawn Trail",
+      "lat": 41.30900,
+      "lng": -73.98200
+    },
+    {
+      "name": "Timp-Torne Trail",
+      "lat": 41.32500,
+      "lng": -73.99400
+    },
+    {
+      "name": "1777 Trail",
+      "lat": 41.31800,
+      "lng": -73.97500
+    },
+    {
+      "name": "1777 East Trail",
+      "lat": 41.32000,
+      "lng": -73.97200
+    },
+    {
+      "name": "1777 West Trail",
+      "lat": 41.31700,
+      "lng": -73.98100
+    },
+    {
+      "name": "1779 Trail",
+      "lat": 41.32100,
+      "lng": -73.98700
+    },
+    {
+      "name": "Ski Trail",
+      "lat": 41.30400,
+      "lng": -73.99300
+    },
+    {
+      "name": "Twin Forks Trail",
+      "lat": 41.32600,
+      "lng": -73.98600
+    },
+    {
+      "name": "Bike Path",
+      "lat": 41.31100,
+      "lng": -73.98600
+    }
+  ]
+}
+
+#Beartown State Forest
+
+{
+  "location_name": "Beartown State Forest",
+  "latitude": 42.2334216,
+  "longitude": -73.2745524,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Benedict Pond Loop Trail",
+      "lat": 42.202625,
+      "lng": -73.288889
+    },
+    {
+      "name": "Appalachian Trail",
+      "lat": 42.205500,
+      "lng": -73.291000
+    },
+    {
+      "name": "Beartown Mountain Trail",
+      "lat": 42.218000,
+      "lng": -73.305000
+    },
+    {
+      "name": "Mount Wilcox Trail",
+      "lat": 42.224000,
+      "lng": -73.283000
+    },
+    {
+      "name": "Sky Peak Trail",
+      "lat": 42.239000,
+      "lng": -73.270000
+    },
+    {
+      "name": "Turkey Trail",
+      "lat": 42.210000,
+      "lng": -73.282000
+    },
+    {
+      "name": "Pond Loop Trail",
+      "lat": 42.204000,
+      "lng": -73.286000
+    },
+    {
+      "name": "Old Beartown Mountain Road",
+      "lat": 42.215000,
+      "lng": -73.296000
+    },
+    {
+      "name": "Old Campground Road",
+      "lat": 42.200500,
+      "lng": -73.285000
+    },
+    {
+      "name": "Stoney Brook Trail",
+      "lat": 42.211000,
+      "lng": -73.294000
+    }
+  ]
+}
+
+
+#Beaver Island State Park
+
+{
+  "location_name": "Beaver Island State Park",
+  "latitude": 42.967038,
+  "longitude": -78.959856,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "West River Shoreline Trail",
+      "lat": 42.963800,
+      "lng": -78.961500
+    },
+    {
+      "name": "East River Trail",
+      "lat": 42.970000,
+      "lng": -78.954000
+    },
+    {
+      "name": "Spaulding Trail",
+      "lat": 42.966000,
+      "lng": -78.956500
+    },
+    {
+      "name": "Beaver Island Bike Path",
+      "lat": 42.968000,
+      "lng": -78.960000
+    },
+    {
+      "name": "Wetlands Observation Trail",
+      "lat": 42.971000,
+      "lng": -78.956000
+    },
+    {
+      "name": "River Lea Nature Walk",
+      "lat": 42.965500,
+      "lng": -78.957500
+    },
+    {
+      "name": "Beach Boardwalk Trail",
+      "lat": 42.964500,
+      "lng": -78.953500
+    }
+  ]
+}
+
+
+#Belmont Lake State Park
+
+{
+  "location_name": "Belmont Lake State Park",
+  "latitude": 40.734316,
+  "longitude": -73.338525,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Belmont Lake Loop Trail",
+      "lat": 40.734500,
+      "lng": -73.338000
+    },
+    {
+      "name": "Carlls Creek Trail",
+      "lat": 40.729500,
+      "lng": -73.341000
+    },
+    {
+      "name": "West Shore Trail",
+      "lat": 40.733000,
+      "lng": -73.341000
+    },
+    {
+      "name": "East Shore Trail",
+      "lat": 40.736000,
+      "lng": -73.335000
+    },
+    {
+      "name": "North Woodland Trail",
+      "lat": 40.739000,
+      "lng": -73.339000
+    },
+    {
+      "name": "South Woodland Trail",
+      "lat": 40.730000,
+      "lng": -73.337000
+    },
+    {
+      "name": "Belmont Lake Bike Path",
+      "lat": 40.735000,
+      "lng": -73.340000
+    },
+    {
+      "name": "Bridle Path",
+      "lat": 40.738000,
+      "lng": -73.344000
+    },
+    {
+      "name": "Argyle Lake Connector Trail",
+      "lat": 40.738900,
+      "lng": -73.343392
+    },
+    {
+      "name": "Wetland Nature Trail",
+      "lat": 40.731500,
+      "lng": -73.334500
+    }
+  ]
+}
+
+#Bethpage State Park
+{
+  "location_name": "Bethpage State Park",
+  "latitude": 40.73801,
+  "longitude": -73.46895,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Bethpage Bikeway",
+      "lat": 40.7415,
+      "lng": -73.4655
+    },
+    {
+      "name": "Blue Bar Trail",
+      "lat": 40.7550,
+      "lng": -73.4750
+    },
+    {
+      "name": "Blue Bike Path",
+      "lat": 40.7500,
+      "lng": -73.4700
+    },
+    {
+      "name": "Children's Nature Trail",
+      "lat": 40.7530,
+      "lng": -73.4770
+    },
+    {
+      "name": "Cross Country Trail",
+      "lat": 40.7570,
+      "lng": -73.4800
+    },
+    {
+      "name": "Delaware Avenue Connector",
+      "lat": 40.7490,
+      "lng": -73.4820
+    },
+    {
+      "name": "Long Island Greenbelt Trail",
+      "lat": 40.7460,
+      "lng": -73.4780
+    },
+    {
+      "name": "Orange Trail",
+      "lat": 40.7540,
+      "lng": -73.4720
+    },
+    {
+      "name": "Pink Trail",
+      "lat": 40.7520,
+      "lng": -73.4740
+    },
+    {
+      "name": "Purple Pecks Trail",
+      "lat": 40.7580,
+      "lng": -73.4760
+    },
+    {
+      "name": "Red Trail",
+      "lat": 40.7550,
+      "lng": -73.4680
+    },
+    {
+      "name": "Yellow Trail",
+      "lat": 40.7510,
+      "lng": -73.4690
+    }
+  ]
+}
+
+#Betty and Wilbur Davis State Park
+{
+  "location_name": "Betty and Wilbur Davis State Park",
+  "latitude": 42.663757,
+  "longitude": -74.833183,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Andy's Trail",
+      "lat": 42.662212,
+      "lng": -74.832794
+    }
+  ]
+}
+
+#Big Six Mile Creek Marina
+{
+  "location_name": "Big Six Mile Creek Marina",
+  "latitude": 43.02370,
+  "longitude": -79.01108,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "West River Trail",
+      "lat": 43.02280,
+      "lng": -79.01250
+    },
+    {
+      "name": "Marina Trail Connector",
+      "lat": 43.02320,
+      "lng": -79.01200
+    },
+    {
+      "name": "West River Parkway Shoreline Trail",
+      "lat": 43.02180,
+      "lng": -79.01400
+    },
+    {
+      "name": "Big Six Mile Creek Marina Access Trail",
+      "lat": 43.02300,
+      "lng": -79.01050
+    }
+  ]
+}
+
+#Black Diamond Trail
+{
+  "location_name": "Black Diamond Trail",
+  "latitude": 42.533184,
+  "longitude": -76.616402,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Gorge Road Trailhead",
+      "lat": 42.530964,
+      "lng": -76.614058
+    },
+    {
+      "name": "Houghton Road Trail Access",
+      "lat": 42.512631,
+      "lng": -76.560056
+    },
+    {
+      "name": "Garrett Road Trail Access",
+      "lat": 42.509451,
+      "lng": -76.555162
+    },
+    {
+      "name": "Glenwood Heights Trail Access",
+      "lat": 42.492707,
+      "lng": -76.541302
+    },
+    {
+      "name": "Ithaca Trailhead",
+      "lat": 42.447217,
+      "lng": -76.514651
+    }
+  ]
+}
+
+#Blackstone River & Canal Heritage State Park
+{
+  "location_name": "Blackstone River & Canal Heritage State Park",
+  "latitude": 42.094114,
+  "longitude": -71.623614,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Blackstone Canal Towpath Trail",
+      "lat": 42.094114,
+      "lng": -71.623614
+    },
+    {
+      "name": "Towpath Loop Trail",
+      "lat": 42.091800,
+      "lng": -71.623200
+    },
+    {
+      "name": "King Philip's Trail",
+      "lat": 42.101000,
+      "lng": -71.627000
+    },
+    {
+      "name": "Goat Hill Trail",
+      "lat": 42.105000,
+      "lng": -71.631000
+    },
+    {
+      "name": "Plummer's Trail",
+      "lat": 42.097000,
+      "lng": -71.635000
+    },
+    {
+      "name": "Millville Lock and Trail",
+      "lat": 42.054590,
+      "lng": -71.615280
+    },
+    {
+      "name": "Blackstone River Greenway",
+      "lat": 42.024012,
+      "lng": -71.582872
+    },
+    {
+      "name": "Blackstone River Canal Path",
+      "lat": 42.097450,
+      "lng": -71.623710
+    }
+  ]
+}
+
+#Blauvelt State Park
+{
+  "location_name": "Blauvelt State Park",
+  "latitude": 41.074263,
+  "longitude": -73.938193,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Long Path",
+      "lat": 41.073540,
+      "lng": -73.935560
+    },
+    {
+      "name": "Red Trail",
+      "lat": 41.075200,
+      "lng": -73.940500
+    },
+    {
+      "name": "White Trail",
+      "lat": 41.072800,
+      "lng": -73.939200
+    },
+    {
+      "name": "Bridge Trails",
+      "lat": 41.076000,
+      "lng": -73.936500
+    }
+  ]
+}
+
+#Borderland State Park
+{
+  "location_name": "Borderland State Park",
+  "latitude": 42.062441,
+  "longitude": -71.166414,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Bay Circuit Trail",
+      "lat": 42.069500,
+      "lng": -71.173000
+    },
+    {
+      "name": "Bob's Trail",
+      "lat": 42.065000,
+      "lng": -71.158500
+    },
+    {
+      "name": "Boulder Trail",
+      "lat": 42.063500,
+      "lng": -71.169000
+    },
+    {
+      "name": "French Trail",
+      "lat": 42.065500,
+      "lng": -71.170500
+    },
+    {
+      "name": "Friends Trail",
+      "lat": 42.068000,
+      "lng": -71.164000
+    },
+    {
+      "name": "Granite Hills Trail",
+      "lat": 42.070000,
+      "lng": -71.162000
+    },
+    {
+      "name": "Morse Loop Trail",
+      "lat": 42.067000,
+      "lng": -71.160000
+    },
+    {
+      "name": "NEMBA Trail",
+      "lat": 42.071000,
+      "lng": -71.166000
+    },
+    {
+      "name": "Northwest Trail",
+      "lat": 42.071500,
+      "lng": -71.172000
+    },
+    {
+      "name": "Pond Edge Trail",
+      "lat": 42.064000,
+      "lng": -71.174000
+    },
+    {
+      "name": "Pond Walk",
+      "lat": 42.062000,
+      "lng": -71.168000
+    },
+    {
+      "name": "Quarry Loop Trail",
+      "lat": 42.069000,
+      "lng": -71.157000
+    },
+    {
+      "name": "Quiet Woods Trail",
+      "lat": 42.065000,
+      "lng": -71.175000
+    },
+    {
+      "name": "Ridge Trail",
+      "lat": 42.073000,
+      "lng": -71.164000
+    },
+    {
+      "name": "Rockland Street Trail",
+      "lat": 42.074000,
+      "lng": -71.158000
+    },
+    {
+      "name": "Split Rock Trail",
+      "lat": 42.072000,
+      "lng": -71.169000
+    },
+    {
+      "name": "Swamp Trail",
+      "lat": 42.063000,
+      "lng": -71.172000
+    },
+    {
+      "name": "West Side Trail",
+      "lat": 42.060500,
+      "lng": -71.169500
+    }
+  ]
+}
+
+#Bowman Lake state Park
+{
+  "location_name": "Bowman Lake State Park",
+  "latitude": 42.4608,
+  "longitude": -75.6755,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Lake View Trail",
+      "lat": 42.4615,
+      "lng": -75.6745
+    },
+    {
+      "name": "West Loop Trail",
+      "lat": 42.4630,
+      "lng": -75.6780
+    },
+    {
+      "name": "South Loop Trail",
+      "lat": 42.4585,
+      "lng": -75.6750
+    },
+    {
+      "name": "Finger Lakes Trail",
+      "lat": 42.4650,
+      "lng": -75.6820
+    },
+    {
+      "name": "Kopak-Whaley Trail",
+      "lat": 42.4680,
+      "lng": -75.6880
+    },
+    {
+      "name": "Accessible Trail",
+      "lat": 42.4600,
+      "lng": -75.6725
+    },
+    {
+      "name": "Snowshoe Trail",
+      "lat": 42.4640,
+      "lng": -75.6700
+    }
+  ]
+}
+
+#Boxford State Forest
+{
+  "location_name": "Boxford State Forest",
+  "latitude": 42.6415,
+  "longitude": -71.0120,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Phillips and Bald Hill Loop",
+      "lat": 42.64017,
+      "lng": -70.99092
+    },
+    {
+      "name": "Sharpners Pond Loop",
+      "lat": 42.64258,
+      "lng": -71.03602
+    },
+    {
+      "name": "Bay Circuit Trail",
+      "lat": 42.6385,
+      "lng": -70.9970
+    },
+    {
+      "name": "Towne Pond Trail",
+      "lat": 42.6440,
+      "lng": -71.0120
+    },
+    {
+      "name": "Howes Pond Trail",
+      "lat": 42.6400,
+      "lng": -71.0180
+    },
+    {
+      "name": "Crooked Pond Trail",
+      "lat": 42.6345,
+      "lng": -71.0250
+    },
+    {
+      "name": "Pout Pond Trail",
+      "lat": 42.6360,
+      "lng": -71.0320
+    },
+    {
+      "name": "Bald Hill Trail",
+      "lat": 42.6380,
+      "lng": -70.9940
+    },
+    {
+      "name": "Mount Eleanor Trail",
+      "lat": 42.6460,
+      "lng": -71.0190
+    }
+  ]
+}
+
+#Bradley Palmer State Park
+{
+  "location_name": "Bradley Palmer State Park",
+  "latitude": 42.652797,
+  "longitude": -70.911048,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Accessible Ipswich Riverside Trail",
+      "lat": 42.652797,
+      "lng": -70.911048
+    },
+    {
+      "name": "Interpretive Trail #46",
+      "lat": 42.654000,
+      "lng": -70.908500
+    },
+    {
+      "name": "Interpretive Trail #2",
+      "lat": 42.653000,
+      "lng": -70.906500
+    },
+    {
+      "name": "Bay Circuit Trail",
+      "lat": 42.649500,
+      "lng": -70.914000
+    },
+    {
+      "name": "Ipswich River Footbridge Trail",
+      "lat": 42.650800,
+      "lng": -70.913000
+    }
+  ]
+}
+
+#Brimfield State Forest
+{
+  "location_name": "Brimfield State Forest",
+  "latitude": 42.1215,
+  "longitude": -72.1960,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Mount Waddaquaduck Trail",
+      "lat": 42.1240,
+      "lng": -72.1900
+    },
+    {
+      "name": "Main Wood Trail",
+      "lat": 42.1160,
+      "lng": -72.2040
+    },
+    {
+      "name": "Summer Trail",
+      "lat": 42.1280,
+      "lng": -72.1840
+    },
+    {
+      "name": "Hemlock Gorge Trail",
+      "lat": 42.1110,
+      "lng": -72.2130
+    },
+    {
+      "name": "Dean Pond Trail",
+      "lat": 42.1080,
+      "lng": -72.1940
+    },
+    {
+      "name": "Woodman Pond Trail",
+      "lat": 42.1350,
+      "lng": -72.1780
+    }
+  ]
+}
+
+#Brookhaven State Park
+{
+  "location_name": "Brookhaven State Park",
+  "latitude": 40.91635,
+  "longitude": -72.85463,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Brookhaven Trail",
+      "lat": 40.91635,
+      "lng": -72.85463
+    },
+    {
+      "name": "Red Trail",
+      "lat": 40.9200,
+      "lng": -72.8510
+    },
+    {
+      "name": "Yellow Trail",
+      "lat": 40.9250,
+      "lng": -72.8590
+    },
+    {
+      "name": "Blue Trail",
+      "lat": 40.9140,
+      "lng": -72.8610
+    },
+    {
+      "name": "Green Trail",
+      "lat": 40.9110,
+      "lng": -72.8530
+    },
+    {
+      "name": "Powerline Trail",
+      "lat": 40.9180,
+      "lng": -72.8650
+    },
+    {
+      "name": "Lakeside Trail",
+      "lat": 40.9120,
+      "lng": -72.8470
+    },
+    {
+      "name": "Talm Trail",
+      "lat": 40.9090,
+      "lng": -72.8560
+    },
+    {
+      "name": "Long Pond Road Trail",
+      "lat": 40.9210,
+      "lng": -72.8440
+    },
+    {
+      "name": "Wading River Road Trail",
+      "lat": 40.9270,
+      "lng": -72.8500
+    }
+  ]
+}
+
+#Buckhorn Island State Park
+{
+  "location_name": "Buckhorn Island State Park",
+  "latitude": 43.0256,
+  "longitude": -78.9615,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Fisherman's Trail",
+      "lat": 43.0252,
+      "lng": -78.9625
+    },
+    {
+      "name": "Bike Path",
+      "lat": 43.0270,
+      "lng": -78.9575
+    },
+    {
+      "name": "Overlook Path",
+      "lat": 43.0265,
+      "lng": -78.9590
+    }
+  ]
+}
+
+#Caleb Smith State Park Preserve
+{
+  "location_name": "Caleb Smith State Park Preserve",
+  "latitude": 40.8558,
+  "longitude": -73.2055,
+  "is_indoors": false,
+  "trails": [
+    {
+      "name": "Long Island Greenbelt Trail",
+      "lat": 40.8565,
+      "lng": -73.2070
+    },
+    {
+      "name": "Willow Pond Trail",
+      "lat": 40.8545,
+      "lng": -73.2035
+    },
+    {
+      "name": "Nature Trail",
+      "lat": 40.8570,
+      "lng": -73.2040
+    },
+    {
+      "name": "Woodland Trail",
+      "lat": 40.8525,
+      "lng": -73.2060
+    },
+    {
+      "name": "Nissequogue River Trail",
+      "lat": 40.8590,
+      "lng": -73.2015
+    }
+  ]
+}
